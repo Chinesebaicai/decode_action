@@ -1,20 +1,6 @@
-//Sun Nov 29 2026 07:32:28 GMT+0000 (Coordinated Universal Time)
+//Sun Nov 29 2026 07:37:48 GMT+0000 (Coordinated Universal Time)
 //Base:<url id="cv1cref6o68qmpt26ol0" type="url" status="parsed" title="GitHub - echo094/decode-js: JS混淆代码的AST分析工具 AST analysis tool for obfuscated JS code" wc="2165">https://github.com/echo094/decode-js</url>
 //Modify:<url id="cv1cref6o68qmpt26olg" type="url" status="parsed" title="GitHub - smallfawn/decode_action: 世界上本来不存在加密，加密的人多了，也便成就了解密" wc="741">https://github.com/smallfawn/decode_action</url>
-/*!
- * @name 墨澜聚合音源
- * @description 全平台支持flac，qq/wy/kw/kg/mg支持母带，新增汽水音乐
- * @version 2.4.0
- * @author 白姬9527(2449067834)
- * @homepage https://github.com/baiji6/molanyinyueyuan
- * @license MIT
- * @update 2026-11-29
- * @changelog
- *    1. 汽水新增音质
-      2.酷我更换官方API
- * @tx_cookie null
- * @wy_cookie null
- */
 var م = '99de9863.5f2fe2af.4888189c.105351';
 function ظذت(s, k) {
   var h = k >>> 0,
