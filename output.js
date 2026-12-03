@@ -1,1838 +1,843 @@
-//Sun Nov 29 2026 07:37:48 GMT+0000 (Coordinated Universal Time)
+//Thu Dec 03 2026 11:08:23 GMT+0000 (Coordinated Universal Time)
 //Base:<url id="cv1cref6o68qmpt26ol0" type="url" status="parsed" title="GitHub - echo094/decode-js: JS混淆代码的AST分析工具 AST analysis tool for obfuscated JS code" wc="2165">https://github.com/echo094/decode-js</url>
 //Modify:<url id="cv1cref6o68qmpt26olg" type="url" status="parsed" title="GitHub - smallfawn/decode_action: 世界上本来不存在加密，加密的人多了，也便成就了解密" wc="741">https://github.com/smallfawn/decode_action</url>
-var م = '99de9863.5f2fe2af.4888189c.105351';
-function ظذت(s, k) {
-  var h = k >>> 0,
-    i;
-  for (i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i);
-    h = Math.imul(h, 16777619) >>> 0;
+const API_KEY = "";
+const SCRIPT_MD5 = "09fcf913d75dee60b0737c03f56e6b4e";
+const SCRIPT_VERSION = "v3";
+const MUSIC_QUALITY = {
+  "kw": ["128k", "320k", "flac", "flac24bit", "hires"],
+  "wy": ["128k", "320k", "flac", "flac24bit", "hires", "atmos", "master"]
+};
+(function (_hOt, _wyA) {
+  var _YI0 = 2632638182,
+    _jwZ = "+q+5lJb4k/S/hXPvhd2eUICrLIHdsL/Zjg2oKNbailXy7wZ/J9LXCW/4EumOaUGZRWMzR6MErgXk11YArHaeRenff7LsueqeI/VwVmfi+PXn9Du7v1xQeDyK+bB7nLjT7l7IkOLzHAal9byRamOU5vKdEzk8hAaq8MG1fzfUGc8ZHc0bM2wMOkTlLqiu1liJOWcY1tzvZHrYm2SQuNVmq03BHJQVp1R5rAWZMaQHC9qRYPOwsHmeRX9Fpplnjj6fAXlRzcSfk8wgJJ/HhjhU/RV6O/gCQOf69XR9HJHHMsTBC/CPvLHjtkVEaPB+ie6inuXIieNQrmivIMaSUSn/lSz1k5BQEtajOthuHDO2CrwiZ36iGRFqqa2H/mqvCtvVFBx94cOL5Z4i+Dr0kM7tszuSJTSmkuvQQDqhNtRRFsQEZwt7JPoGH9LQ4vmDZ584XXyR2Na++j58PZKxDKbnoA8e6qa0rAn6w3EU+m6SETN1h4TUnAXh1FSV5oA12W8sJ0Bc/vjsI4Umxr6yjflBjxCOmouCRtxOHBCrXIEMCFKuUO9evm0+zxPK57s5hcbcKbUtqX5xwKi9B3n1cDpJ+CYGhQH7pbhSTB3+J262n3BttSppwHvbAX7rH2ISxGpTSAu3wfkyMtql7N6pXjPfWHRu/vvj2xQTIa+2A9SnYRygFdIpcBkBnu7e7snCAi6NgDuq9ZA5DslKa/CEeJaoz7pk05du6/gG04VlNeTBM2N9rKJxQjMNmB2oH7cCkm3tVSgEfHaD9p60nA/lBJwgjR+8w4yXcatwnKY89NcH2dFwejC1/nlhHykIJW5wLS7IgJU+CU5uga91LimPC8N2lWAiryBLXpwjep1OKs2hEGq4byquMPts/XkJqxAfpnvQ9z58gkGgcjXIAT4+DSl2ucCR7p7VCnkWDlKz3WTKcLeUwebvdoerB4qx908CaebYfU/EKSW6DlO9BD1i+Fg7y1CnBGXo/QbfSp3Sj6u4w1N7nY2OvMhcb9CotEHzN19MitU9Hfxscq6tUO+BLCwGcFwgM2b711mMbBwRupsuCiO8YN5UZN2daAoB18fw1iXd/YT3QDNjwm/xJvHiqmsLc5kGVtWJ/l9LMs5L68F+TBA2Eg5oJ8BvQZr0Yyz7fCF0TbXX/feVad5UrbLVBjE04plRIsQ7ZyZnTqyLpkW8lg8g5qY6o3HQeU249cjXGKFgSkclr6Fxuc9GCimJlQX/YXuiJPzvk1WTukU2/1TjlqmuZ+Gdq0RnFEjVYel3KTaalGvIxOcwQbtfXwr84d+ojX43U7O/DAm/AQP7O38Wse47a5DpX3hC9UVNy6cWVOgcN7O2HBItyUOg28ETRVTYzFLDdA+UcnzAMK5dAGfEo/OjqiK8zIMKv3L+YCMdDd2YY0cSs7VylLDeb6vu39hDx7YQ73xYOUyqxexoXmZ9KgFtb5xHUXrvYAPxEIfAH/qpvNNwnXCNH62Sb1eY7RZb1RJJ0vaWTVc5I8ZQnQYbjBHYCUUH7Q8eI8Ma0SF9u/eHSf80RUe+DjTNi3afI+g3CODKceiiOeJPkZbSY9ybpNG5r7XBep1ICQ6ZvLuXe5prH47X1InlGabkDpq7Y4KZhQSX/R3fZr6tZI7gT8t7FvV960oltYF7EAbzXo6sCXhIA8GLJNfIUtxB6K8F7UC251NU5PGrBKPTNick2ScUXsac5b3Vu0vHBz2hGeeqY6q6YI6Tyt2eliv59kRfzak0iWA1jB9TgMKDOc+cbn19Ahzig0nnpoNXw77BAa1K11I8e7A5yjLN6r4md5GBGRyFXd6kAjELDtyUsaGWw2svJpIwGOJU6ZprRnzSw5Vidm1zqTqR0ed8o6EaMEpNVECKURdWIaBN1vZPdZtg0P4VoDXioBkcINTCOSRLFaY9y2sJ/8pGN5l/7icLsVrsk5bCMx4HhsW5mZDER5ykQIrW9IUSOlb7G4cR8I1Eu9N4/zw1L8hSgeTa5TURhJJjQzSdueRUbX7kgWppTsZK9fq+HFTB24J+Nhs0t1wq2FcpbNtg9PXDv0KQi37luuLrfGitjCig+0U3YSUz4Plt4FswzbiJO0/IKaZ48mWqf1v1V8H5NrqZvK+AVRThwvV7fePDZNh+nun87nHd9HuDspwjO6TfCN/5EoFpAAhVhx6zNoEgmRnUDcTMiITWDCRQCxgj7GlKKq8X806s0fHLGSIlQF/gqXKdlATi5jZa6o9GbqY9g9pBKic+DN1xo3BaGME5r86iOOZ+WopzOyOqIRtlUFaZFKblK2rohrZJiYQOPKughxziaH9SQoVvb27Lshe+zR12PQvI5OLkEqWjDfSQc1fB/tvPmWxVLK/JAVbMi+fW5QBR9Q2y5zAKjN4I25NMJWtQPI6rArITs9JlK7IrvZ+V8ELgABcWBMdU2NKgXmyYm+Ei0xRH/412fiaY/Ms3RlGq3bRQHz/nxzSgXtgQHYJpwjL2/q9ZFMHvBPLvkh/CK0CVkKS7K23UwkNdeLTFAb6IPmc9QoqphvTCyOwoTXJvco5pPp9VFUObj8vHYCnle0CM0U9ToAe6gggg9tpjoMjRFiLJkKkOxtT6DWPki8k8vowcac+aV0Dh/9jEOPLVoHJ0953kCYBsrvk4gxIextPrtWPShINUp10CD6MVaCTbhbFK4Gsw9RRIy8im7ysuyU02tLVdrSFHSxbER4M8vPgbnJLwSpvmAdnRYeYI5DKMLrbZiygbNovyNNNpeyMMMG9ylJI+2DlpTLQ0X5W9yUOv8UFw9e5BIuW5nlqrYPfrdizFYSN0oxUBPmWOZRDtaxRjYTaF3c/zzqYirJJHencaq13CirA2yAGUjS5Gc4IqRAJLuVAtHCeqdTGCOHghAKrHVyOBg3jTzTUnCO4xisx8DfX35HsxmJaHj1Tb/5JLwnhaqZ3iGf0D2t+g4lVoAWNq7JqDFsG9680kX5QZYOoKdGfglI4V6hhYwsVs9qjChk3PH5cVVf2ilr+efu3/16KdKvQPWw2Np6717gMw6fxF02vebmNqllt81ulgVjb8YbvmB6bUUSsA2j+tZ1S9oF9P5bpNMe4XnoMVts6gtcOTjbRUrWaXkOoOwP/un65+JXpm8EXOAK1FRJMz9v0PwKh5oDS72fw0lA/gWv20dOYQfgY1vI/PybCFnuiPrQX7OGsKuMqtnwguAjpIbApSkCRqsbC1PaokX4ZjeUGU2YQm72JN4DuGqBQMj0/4xcaW2RxYTEsfs7F2+qIK2hxBP58Xd2cGRl1jeZkF1Gw4MnF4D5YgIxx6CRop2fhQSKMCNxFNNwMsQMF/P5IINabfzpK3s8b9WJmzW8HibbcvZkng/SRHGMKpFKAiwuSTCxp8vzxaUDvCpS78J84T1RBmvl+/7zhDuS70RM9wNuH9eCuR7/PUllaGydtY+uiaWgEvLr8kPMePMpPg3e4gw51aP18kkqGAfo9LGmTDkfwmiR+OT1P62agWPpLp9Gl7Z2dn/FOSUqGTD78jBuVmQGOXv1HBAhJzdJD6HcTb7TFYUekuti8E7PznM4EGvEKvH/htofbXPqBhRr+go0VMyRUq8a5p5655aghxK5IBLIzhliNB0lOPL5xyELSeTvL1r55/kHrsRKAC3HKBjNwiO7/PeGLPAxOyUu4RHyGCjlrmYFVFHUEVul88sFlZQRo/9DRL+MWxyay9eU9om5Eyz6b67HID7/ur1Ij6frmNPedbuaREAQ3GmVRZTBWgSZBkop5tVlxcQ8UCEFCQTFOTFUQ5bGdN5HHdcPghxqOhmQC6kKis82UV1zBU9epdhObn4vZ6DxPYBv1MuayANdTngUJ8DiyP66/EuKhtO9YIjWiHufdXC3I8A0cSwrN9GIKvWxAI50ZUUv+trh7mCrW+bJVZMhiFQhI2LenHNjKOI5DiJqOy+SoRlggYB/cuBTeAmTZThYhlkSS69LvGi3rTumPzytiQ0yX976POonIN27mD4Ca//iP0Wwu+e8OJtyWZ2X6QQSzx9I270uMIRaL7oHWEJA/wDKptIoVQDrWh0dv5vg3uQVV+G1mqdT8vVj8CyplulylBuODCuSx3nbNNUwl1bj54epfwMWpp01fBHiWIe2JbSNua9daeVPhj1v1fKDLtQAapkb0PkPACORcpijVra4ql6M/pPFXY/uGol7iHHkI+/kTVAe1B4Dq7POo8PQsx1khMBaVMQ+PuNCspV1ls73bK8VBl5dgGboijr9BJATIX5VsXiuL/oUNqSipsbY6iIc5ndACgKtiv5S+nKi1vrvudHEVuB+ikstTP8IvrwxLc2GRRYlQhR5AnXvMusYiFna8OA9cQ8KIWFtzekpWq8I2Y8TgvjG0RADo7FiYe6X3TXNCnLaWfGidVQhhkx+uQunpMKOKlYat5+0cX78LXIX4b+fWgjJ3mGigeY3HA8M2Bn8VTa+5HOHGDBw8Ci3Rck+Fu43ZGrzUfKNKgb3HWeM0k6Eo7Mdt5LCvCKtDHH4UrM9LT5blXOCTrPW0gDiDRAcgFxUdWKDR8e4uqc9vjhSAwiLr7dhX3m3JoYU466SQUbAAz2BdawvqI0FXbfC4zheiUtEyHG7plW8NsqjWxNEWDj/v6p2Xd8SmagUl7Gmh2aHcjUnwPiymYycuXhc1/49LV/8ZUUReH0RPAATGQiiXm/evUIDfR0D1SuuiZ7pC9YkKnXX6LYifMcUzO3ABEYcZGW3NOkl93HZgquLCmOe9YizxjLbN2GN33kTWQpwQDWt8V0TzCkobqz/kE0ErN/9jGEUcM7TspazqiAhfOqquI1kcc+HhZFotxDrPYx0n586TK76T2XSiDt31+uWIHChSqz1jtVxWkkAG41A6ASPi5mlUZKWNrvhGwtpDl0mRH3w89VM0a8w7i13AGKZP6u228Q3hJ3Dy/M3Irqns+o8S4qcFq6s84C+utCk6WhKyUzaBVw7JBjmaO2tQOaMwZiPrfiLAA3G6IwaMHTKioSc2pIUDmkkERb9uQB/5OpsY4FwXL/6mGPLyQBR50f73G+iAdO0sv48nk/Dn3TKy6W6tYSdk2KneSHI4mI5VWadPai07mh++6kYp/PPw5EdPMauU2MTa9JTjMk9tomagG4yHVmYApg1DaF6JzmiNPp7c92+eg4feBOpPVkNdT5OpQGdmxdUn4Kj1Pm1XA8OISYao8Vry93wESm919pwWOJD/F488gWA6U+GEosrI7ZomPzTn2LGUbf9v7TLybdtwed1+uCuAvHyXVwts3/7sDdAzHk+qX0zu+iGvqU0XzngWv0prUAm+WtX7XX97BntS+I7Ovqis95wBKul8j3yyX1olQtwJ+SyXtBlgcFD2GY9me52GRwNPe9DpQDeEUnbegIWmSI0yOfoRokDyNLUKebKsmraPZA0SShki2dxuBqAmsnyhGMbFRyYCUILgzvNbewIoAKn0lAw6d+b/Ja3Uq6JWF644VTUXYomf94pFYNChdCQ9cBobr10O2hidd47ei3c7QN1T/Tl6ZIZ1+LlQMibK6RCNY4hTgU63+lYdwVgaiEOadk0ig+A0UK6nRHCmAju3+YCOcmRwUaJfjGARdo+b/CauGlfHrhg0iRWuuJtvVKBK52P6Ry0EGAtpAYqqvJtxLck05bGq54GWSkYpXaF51S4KmFFMoqXzCOUraBn6iJwGnXFY3Dz1VWdAxsKKxfLWGKR7wuIa3vBLXcIh5fGSpvrHmEpV3Xk6gX1BadsufAHVitxUzA3mKMQnP+IH4zf72dhdMDyWL6sDH8mNiLqX+2Q2ndADWFsD375fk2Zhix8Yp3TDGbLMA+TUuKyYPVCfwqhTC1p4rb33lDhE5eU8fa5ZdxBbGagAAvf3JgkjkY4/Nm+hhD/yI+YsEgiJ19gjO5WcsMn+rD+Dql9my7OWCCv2inBPiJ5eubzSDFm7Dr9fYQtJAHxLXZYBXAg+Zpm74ZxdCzmAD4hTQgfEwUNTQ6+xk3D/6OtGaiptb1BEIbMfisIHKlYvhiKJPd4WH0m48n9+oeiCWQg1xql43Wv7GmJQt5T7qvRHXkMRaLDZ/GIzwfA6jo2GSNDjM8wY0CbhztdGFc6S2cTUPGxttiVHU1cEIQqMjuxAJ1eDrvWv44fQwuS93E7PRUfiL46S9DkvqVw8EDl7yypylW/Gl/spQgMfEY7ZSMVsTJbtwNmCfeTLCsy4T54dQ0t/jKForTcme/ldZkS0BdK3dQeoafUTmsl0jXgz3lseCVPQuS8i9JqfsQI4EspNA/jzdTplK+sOqp8Shj/0sT4Dq+6y0AcfI+SS0nQXJKYgMX7Da9ecuilwlHP7J8cdJS5XkF+t7RRgZt6vBebrti3HaPtdoks8u1th0RajYgRw8VYDXcmsaT5QW13slDbr1ZnX1YX40Y5AprEd749vQBa80VrLHM3unvCYSBirhqCqMWa26zQQLzTeZAtryZg3lrDvYJ3JzRWdhbl0+VxBA5fZaRZQTrDSe7l0Gj3tUTb09M7nU4hTGBkh2lht8u3fltKmNX5r+pz1EcHhKHqQUSQ+sQRdLgNsAvX4fqXGTdqE118NaS2/sVOCasx75K3cuFD9W0SlWShsv8ZlGzMRgXTx6krTyqu7QplMQit35OHiSw98YA3/OeAY5tnnKXzjk2PzxREpCrpKjRkNwqcnfuihqNviKxdjHzWG/ESEAeqjt8q6DvXg/eha12DVQ4raSKVw2ilK//IylYj2AdPmZ3OmCSDklwB6ncaO38+UnnCBov3TZZQEx2g2PIUcUQbTUrlIiMrJzKV4FzoxoxMJN2CY1IpgddU/+hxP1HFxXEG+cko2N//H9WyPiMFfaMS7YoRsWIsHeA9JVoTLffwOAiVbmyEWrHM1YGR7E9qCtTCDpDUfszQegQ2po/dr5Og1N45hDPrgIWKDftzqrDjTSNxJo7FcSQ857vA/sivpzc6evsDNvKfmz7Y9uNNDT1q5bjdcOp9jrMsZwCXUd+AlyE4UVgK8/iCRTDZdiqOm9pvk1/E5+bIbTEFX+v6ZqjWKRPrFFKcI2t/Vso8yFtCWckUvYadmBvhJlxA72x09BKBA7sPgfDK1FgTRvF+LOzwYrakq1jeHgg/6580xJSWw5I6BmBHHL8juNFJWvuUXl6imMbU09ObMdrLnk/O2A6V0ClAAfF9td2M3zKyg86zDSL34HV4TuUTwhAAhwAkRGbV6GjULYzVSOCC+50RMxl0SqjZxwkardc+xaHd4BUeEef2uN0+3sgiUwvfIMIAVOtEb6yy2h+QEfZLZpJ569k6XBwU4FaQw4zcuZZ1cXkMq2h1h5Vez3znIMMCbfMHBDVH7SWzrQuiANyCssjQ4xk49Ms351dGAky2yIDuY/zwOiUZaqXrvwh5UResqvjLNirgU6uOg+yM7ZXU8NaeL/nNUR7xxa08PO6Jrv22c1Mrxs6wX6gUxuaxRLfpT0g4ZgnsS70N+G8x+EHmzHXk5BMLPe2WzboeyirGQmatyfILV5nzZrsPCKtJXaRl6j37t6VAmwjj4g5sO+Va4+C1203Y6NM0YX9+dvcnREnFYVlhHpj22MEy27i7p2Miqa+R0FNVj8n2IbB/FlStd1Ffm6V7jJlxS2Cn75Rw0QDY+sgYEUYOqMsWNMWlQYysOPpyHcVyZ1YChlEGrKapXcubmLY97Es/WgdA2ZhaeJE96/FO328nbZevCbqYEMs3F7ibAxApK9yOFNaCfVNHmzUsXdjlWRBRSXLcIGlP3+dAoN2dkQZCyHd3PwhfLDe81GFW8x30z4KN6BrZ6kN5nlSjgeDDhGZ6ScBAJRhnbHpPc72bd4faSFAh0iWeHxnYJcrGntpEQSl4rLaGDMnPrLf+Ym0SL1cS+yz0qLEC6ECA5fcbB+a+tbcCn+SW6QTW3o68wAn0RJyD01zxWUZd1Nkbab5ZZ86BxTA+1EXpg5qyF2V3KaYgGuKpdOYLNjkSE8I67Mnx9UJaCf3WbI9KrEkXtoAMex1LNki1GMEq/TiGJiBRKnEujY/q1likF4IER+FiJhwoJidx6vsHIrwXcMJHUTyAiRy7Z325lJEaDm/DbS8ySffjvrHrxE/ysIAfc510UJ4Dxwt3ZxsJBNRQNhsupmnN+UmZ6jvMjIZEhErIWCo34oE0s7svg3HDTXmhtAdG9MWBYemN5631qzwf8Ten5AkNEQYg7udLvpLprsDpit0L0gumMGTj1FoDkzj7o9CrPUIYqPXF2ph3FRsX2wMObSqiKpVfWGaSw9LLBVmG5dr+tQ5lGagZX+mhOT7O9y9urMZJnhFwgUsYSO7F/ly3OnVbBHYp5zxKdwpi5q2T+q5rLjwutxkhCxhZBlqsJ3G1CtCBtxnNG8PRE2qbqJ6ZQw1zrhqnhwnBCpqXz8EeRxq6Nlq0uHaTXo8hOt4qBO4SoJ2nWzZ47SFgCT29/I0bQAaeQHXPtVHSKnc0sJRFQcrCQs8Rn4nZ1ooqpuMHb1vPNu0WuJ86e2ZZ2e5g4YzsiE0xbh0YqIXgQPSCHJpoKIvn2lZk7nevkeDuH7Rsb0AJ5Ot/G+L4bKrlEcRZdWCNqTrkFlHAMB4pdW8CKNcXfPQrsAv+EkmGCN4rY37KHR+HcQpC+lgscGh5frXjr640Ql6uhbTsbs02erTKsbceSDr7GjIQ7BJtEF7yb/FEdefefkqeLISPWNv6F2eVwD3tv+QySue7LKwrB8CCPwiythiXTS2Pi112T3MYGTzwqMaGc8cv+QfxQT70jNI9BkqALLni90BCEJxftcCISbBdn+ND/maogLKCGnnj4Nc5uSjYrgwYeXewbi2vqQ02z6d2F5zBN7lOHyCPsxp/h/uDCiMjOCWgjdwhlrAVLC5jVA1sKtZt/5IGSma5JeNRyhbbemCQAGrGUilqaRvL4PXHhc6ylh0rM698arIW7BrvF/ZulzHpWMsEIcQcahHRFTxYUbQHyk81K1IveTk6lG2IJuJZGMgR3Loosz5mzMM7b0oayGQoF/rHSzbYt1JzYkAynYuKlGqCXt3GUeacYY4jbjNDQsSjRrKVZKxs6zpwnw2vkUBPeoNS7A3UYpKDSEPxNAOXTgMkJaBUqK10+iy4bYATkjpNO+QkEF/pz4411N0jKxxsYltQ85K58O7Xcr/o+uodyeip++Qi4ySEO/J7VR7Xj5nKMN3sh2ARAFKKIMV1J+sGwKWCrmVQ41pUifZWqY7EoKHLb4Y+YPd8brDHiYb+3fySMcneIgZdF30EmgN1/8PbxEFsXWqdrzOLv8F5yByoSiIAXPAKjHrU0D+SAw3Xa80wyPky6oMK8nCE1WUzkMDIoBff0hYOhA+arrYI8w7LQ2zFu31ZmrvjMOfwui9WNGQWPVI0HDXyBZsBKelvwqgPp72EBlHQ40FmepxLhGYcLBu8Rvt38DE5nYiWfQitOA2SoGZpA/Geo4SiFCKk5RguRhlEcOthB3znKyFJjsVqsa9NLTHfs9T++z6ZjuUJ7BsYotxGzRxDvUKXtr2emJfr36yhkou0kDAZYDg0fvoXwNCVgXTlCxOWz0yonOFNQjh+WByKPG0omQroyIiFVf+RL8djN8ti5I2OpTGJcwNLnbe5liB7RjRSSscufNRe/wlFq5BRv3QK41swbsjSuSacwcf8gjRW0R5WONH6HTNNdzqDduORPaJsT7WA8C9D3TVBooXF09xCIOA/6LCIhB2uuBe7u5Sdck54rxt6iMOIRqYRJyCHnUHyrUx3EMu3fRnwiJ7IJKI5UwdKv9bpn+trjVVLwyCeLGEKOpoGXhse1QnXr+fQ9L5dhF81DugiNxx/gr+plOpnZjymZ2jicZCRkOCXCoqVFINY+A6ux3uvckfGEl2Oy1PWvLOSw7kXwy0dN8gfgFYoOoZG2WqUC7Est9XYRlMPgpMjb8J84Uw2FBaJyhjw2Wom5tY4EXJYeLISyZsPErEs5ZjQXdzgL33x7LFPfm9LV3KoA4MR1W3LHJx9Jld3o6z8u87mqCu8lQ2Fy3tItohX1s/Fif4JqLQq6SLvH2hx8/1x1AvZjIuD/5LIDWluXpvKO80jJ+6bLHHmujW/Q/xLQ8EBjartGx9gjv29QZP/A43h17PhkPn2QDWvZxXxG1XvUBM37z8QZSyCHMAYykbeU3pgPZj8O+BtIRgAkk/+Vw/jAKCfDzU8sU6ufqGz3mL0EpvTcvM4xGcsKaQla8oD96FsqCDREGNefceiSsXrUanj0w97ttKzml1DozzDc9XgkmOl1g9DPCI1ZJ4+IRbhC7o+z7U7BJ9t9fiZ2zIAJ4VVqO9mxflR7a/QVUd7o4RhVaCOLECsvEqaP5kN5jwIwn8wzijwKGGbvrI7Ofm2DeaGlpboihdzEy8uHyIGAAp7OlCLrihAvTDxZ/xkNW62PElVFDVxZ6FbtjkbQ5wUBUyKX0bInSw6Hy0YiBcNdsXElgBGMp9byshHl7MZewy3SmIYFd8NJuCMJvmJJq4h1NlC9e7eGyKYe4f5agXNhS5FoYQKlRu039ZN0eLICiz6Q0IoOTQaE5YnuUd1yibYM7TLX8wsoPfT20PgKm9g0d/2lv66ASd0oPH71BBHY4lMydRCtFG4OLNVir4aymFAdnUN1i0pQETDeoQDHY9Hc3Xp2TG2ImRp+1sOWjBrwR98KzSr0tI0t6NQKhB3XXnI0QYBTg6nNOTzDItiisnqbo+5Ae2WWIEQC4o4lpVNsViUcxIO8eSreJ+VOmQdcJsdoRbtxWKdZyXG3IuSvw2fKf8rjVSiAXwinu0fmQR0StajWIPGeNsE/R121xE6WAe4NaTgIfmKcrewHtMO5KugB2JIIca6uGphIoOSPUOrYlYGNWYh1AGdk3lTxLJTmFqkY/RVUklIQ65x4H+rdeEbZkPb/CXdwje4ECTNyRnkXaoVkvIilcO8V8g1DNfda7CGS4QzEKWXOTWKkPHgmT9A4RE0AAT9dxQB5sEQxh9L/526XnHjrR3XiW1LOA/bbO9e69AC/ENwdtG9L/YgLmuGcSVls1p6GHlpis816WDeOBsOGiCj90GwaqjGp82BbJ5Wxr3tQmQqO/apwWkiNZGJ4hMQ2olT1iCgvn8XqNfwXvf1saB9R/c18hogmZdeZ1PZA1aHaAt5E487r+6Olk5VDqKQV2AO45gbJDS5WStfwpw5YzXGjZ0vNkr2eqcKm9Bn5P7pK76GZI8d5QFcicnGotE13oDG1i4J4zX9AWpevdSa2pq7t0kj4udIijFhYuDjbhVH0a7oqWGoNMFndHDr05vOii7Ym5l093w4sN6ZiGXePMxtK4dM7q4JCdi5whxSlrFayQeELvIoI9F5E7I08BleNyuvGJJCRD6FcyMGAglagf6lFvJM5QM5uV9HxmwmMDUt6xyyt9gwyUWNuZKusA93XMAHR/wZV89gC7Zq3t/PqSk0YCAhTBv0rCXdUDg0Z0RumLGeAkeErMS87+fPk2fM5IG4vAR/KhTja6C2s4DBPLDnO10ZR2A6/RxzwEosjbsenZp3HTOkIwmTpdPUgdx9aWrUKeg7DKa9Dt87h0wEFDmT2ppkq8rKyKBWrTiic78TsZCGhKhNgvwBBbSWutvHxTA0PHotU6YUq6ecdqaUqfXyo74haOTgl5PmCe4otNa5fIkSP1bYv+1xiybXAWzB0dJq6pTpNsb+7e+FksJZYAKC2HEpRjZBODLbqkQpDcHtBxPjjyeCFb9Ll56JW2WIUGHU6jq2yu6d7LWwa2RnnYLP0XCW9yN//TUpKADOBv4LKlnB4c5p0X5RJWbVcUtGZG9EzhC2QvuTGZn13DI7+U7aybPHBJiA7e96psKipvDk0KNTi9IkYO9nWaPqRhK1aZbz0TRR1BRUMyUyMVdnjAXhvEJtDxbdSYMsqXgJWTID41xOgRv5+oGvZKXDQUVjPt2tfkuw3/cq4RYGumG1SDKAQUUs+A79/iI7d/iUv3B8zH1OBVehqxkCQBg9t857BV6xTg/69FSIz/w/LERLy/xt2zDTab2p7PdPqudLa1EJUGiw9WHHvVatya+qaHUnG466IdNbOsBYeOvMoCJpxF3YiXFFAmWQEq9GuM8QE5jK5e0dW6l1JhfwPYCXMTfAaDkTfLIo7l+5dS8FTQujxZ3yMA0Q/cG++Tqi7fV9tmvgmc1xqG/JFyFnstvWZ1deJH7Yqtzo1ri8kr2tiHJmkqxQ6GxgsLL77U/NnIT4QmXXlBBbk5pOsgz7q4Q11eTcF+2hO81wcK6k2+d3B008itL8OMLI8l1nd4cFV/O5RNiJY+z23KNGUVeyDLJWaDhVxR1d/JGdRrLPUhvo9eYzMEn7x04bCzy0hRTY0Kt3xIHcwJKL5+dwMqT5/heYGPwPu9vU8Ed4YrwKdrhDGOlAQkGPtj4Qv26ceHpoOUUPLRy5pBK6h7GVFeCvjqCBFWP9PufhsWsI4WKI57dFXcnrJva7FqLeoHVp1W+utbhHw0HPOdR9wWLrWWzRLrjF0CS3axCEsMWd8GYCqMIb0eAo++HpCWT/t0CJWNWx6T8e7JdH//cIEjF/754i1zSGR/0u78NHvwfOfvguJH7bu+YVqsuqn/sVL5Oz+ZsW5vBP5CZsP4dbkH6WaUszKuCCfyDkB9IVJijACFPv4OoM6YDedW3JsFCWTbnkKr/kI24r9qcxrPEcbJ6Bdl1wAYbAjwx5ZZS9dWDKODPMQPjl8uLTFaWPyfm2zaY2T6zQXCxSdT9qEjSbOpdBYgVpxkn8ag1EZ5lyhUyrxyJfDjyWQkp4+ky2hw+k/b2uZp4zY5SWSjm8szo/O0LMTsxtiWefLWxkk7LBvaj59jdZTv6IQSKB+3N9xL8VGNflSXfWcaoS/d0ELKYQGKnwlgbDvpp//FP4sjetNHUVH18vDa6c7Dg4M8sks/G23KzIJowqIaPHk9B1RZ0qsJunn3l4F8mpmjHrts2YSQ5Ym99BpSWMAuxaMmRSa2xIHm7slBYPEKX4oSS9cT1qPwxK78A4USscRs50VnUO2GUpABx7PucvF5MTvqJDqb2UtElfHUgFnibl9+M12+DMoMUw2GznSJ5g1i08eL1DpLUobfOU764KW5YSXX0L25moaC6SGH1aMRmnHpzwrREkfgbBH9bS66DLC/3Fw7qoUdPmYoasVizSvz7cVZhg2gT5O9rfd9paNMLZ6lRgSPJa6kPffdrGpBu++t6Tc20bgQN4Jg1h9qvnAcFYBVLfjVrIKePNaAgyUOC8PAnc96mVdTZ79ZKOw3nchDkR3v/aaNJ4lttC+zotOflKU7GPJZbpke8xtpGIEAYQL1C25FiXS0MYhdWSmmJUuhh7m/94bw/bxgtTZWivLAW63m28ny2rbY6zwDr/om+mVSDEk8zBJ69LWCE5id0WU6HVew3fVfxaKbEoSa/32th93/bCx2svZnh3mC/Ylr0lMzWmMceWfYcAINOCb5HM2IRHl/sX+RBNBIX7g9SwaGsbf8ByulUL+ZP9hiY4o5AM/dxntdXR9k0FQ4v2r0+vwJybYtgiSiSjfKAvHbMm3Cq86Vv4TpflU2dn4FG9ZEa6DEK+m9pJGaISLOX1WQkvK2WsCTyRB9i3BGTFT6L9xFMFz2TahwxA6sPEhpxcTlxb7v6l9KcFfgNCg7XYdcdUPwwEpcIE8oYdGHDP7HcsKtnILmGA5xZSLMUnLrzool5BlypKPgIaiL3BIza486tI9s47ScTKHHre4NApHZ24tbFuLMrlVU9ry8jlzYvWsgsf1hm5rcmSju8y2pE2AnG7orhIA5eO+7T9Hcw/rC+74eJXsJ9g41sEpOM8jt20slbualFOFzbedsd55w/39WOpht/ILuTjWOMI+SPsaZjMWaLCxVNAKh4vdzKAjWGyDjRVLUqUpnz8BH5bQ9WJUKiYJ7SR4h0Clo1VHX9RjDrNuQUGgEoDkxpfC9EhjicgP2Mjg7QWHs2iNojwN12QDmOqCMEylFDMMn4mBPfWqQrDUiG8si81KFhs4Zsz6siplBSDYmtY8hxNHXx4+vhEX9kaTLOpBIO/3oJp3HU9aY8vPgyv6NQ8abEI65VjU9mZTcnkmdnijqe9zK/+WKzk2ycvnur70YmIarwGe5IFVs854SXoL11LqsE/hFf/G0UsESTOYiVnzKI8MpGW2PNNdk0i0sOoxudmliIz10PSB6K39QlHary99XLo1TQFMEIU631OOAf5yOJBR+H7yhbNk9Ryr/DzQ5aNbryOLNwe+KRpuH6Oi3UUqi76ar+iQXlOgK4MLkGcsFcz4qGKY8jtjYGZDlQ9azD4YLi6PEPG6uDojyJZOVIhv+mpUhfL8e0pI83FxgvxffcEJZs4Tfc4KMQImxG1LfdHbViYsG8sYn74HCOvz3tphRAbxwZLnbp53IrZbLYV+IJIGyIzWwhw55bY6QgT5fbgfUaT0v/jBp3xS7glFy3IRE9J31sFzFQRu1DmLlOewB7zm+hjNwcXDnZa1v2eW87WQxbC1P5p6+FA55rcYmywkQNT+yhGcskxivrROe8dpdJYfiNZKMZnoLjyYsqguKak3/CTwavagpY2j1xyJUi94/sVFt8qDqi9mB+WaofqPjoejsdt0fDVplnncdaIL2Z2MGiWWQrSw8Ke145Ev3gUq4JEpxNisduSD4JeWspMbT2A0n4HTiLoa55OeTIO/8Ht1xX92o/MgJI7htFblBZKufvuML6rAbanJXDPES4RDgDYFuwg2Q5RQIOaI2NvMLbugoattb9rveAoj+InMIUxsB+LUliaNbxdsCAjavN2XCZbZmAyiZYbfwKIDKFidIuMLT6nDu1IlEHawVItTYGjQfP4xT3qmwk+um5DyEHmMCS39RfW849/5kkicrl/ux3pGEa7O65yObAGzNQAExFIRq3NgyRnXuzav5G5tE+W3RaImj+r8tR9s8jF07Q4yMXCKN+xNghC7GmNcx/jGFm/CcBrDbGif9t6wS2x8ydoCiV0M8O9Tw2hwpmiq7EB5MKfYtY6nolsCbttFPGvY0dIpTIa+Z59TWho7HEJj53iqROr1t1urJ+9idngzf2/J7lKQMYYD99rEUY0awMLpV/mYbrdzHybXPTEYWZO8hgEisb3Odq4qMEzPzzZE4fqQRIh6rEtiSBcCEl36PF85uq0Voo91g4gvfX9J3X5qGB+OHzhXmEIT5V0dYHVSlGfThACBlwHdZm6hI/H97HZ9bxODDBB2is7k+/6dqD2kMK3kX2t8XC3A3EqWQFWuxEfAmoVo1nrJjPjItN/JrXpCyq62HuFikYopBzFeKD4WG1W7+PEadfw2yvKFxoozEdAAIoy4eSa00KwVo1xye1wPfH1bbyQL8k8QiSTg1Vs/DyyekQOPrW7iFxUWZqVOA4JXJf2C7lm4ocSTnqyH32ITj7qAEjgKPVa4DvbcTDp1OLqLDMAZuFq9FLsqvKEZjA0Ia4Cqo/8EkdUjpkaS6kZsgjQ3a10XldIi0cJo8w4t67r3lkREmyldATcjaU6jAbLK6fyN1ZKMwhIG0vFIQoxViMphW0TXIATvd9qkp7WClQa21GlbU4KAc0DmiLbttDiEGqX07TZ8X95ZjdnQW/FyJWO7+eX4aPQ20RrvFnaoU/eN2jAQJAtmkNnGuBwpCzWzSrHJVlctkWZvFb/LCXno0i61zQ444e9IMZDi+tvP0Tga701KaEIF6dl9t3QwxohaFbJdmMKdKldcQBotat0gvnGfCeNWB24oWiJlUlpYSvyHjN6CaDuG0+9tPD616cDT980mhgn5KiPtU1arYcXaKMz2l6ypP3l3Ycw60Gr3vhFQYbYotRqX39vOKLMcV7knET33Cf3KcsJcz57FNf58bTkEasmtvBylZVpSPgmK8utw0oWcK+FxNG8MGXZhcn37efVsj00CiWNaHnD7wiPdzFhJfJtm0plBNLEw40Tvq0vTNOtOQidybV0OB2ndh+X7dK/btOFvfzK9BO+S3xwgnPWAwPdFRqrUZVUXlZSsHFfmmKX0XsAxt85GxMhGwnVdHOtjTKs5pbI3FdeMnOZA1uXicH1tWHMQT9ILPIBqlOsAmrMlaklgzbeIHSWfykjR8qYP0S+2038h5Cn8rpUQHCiL5KJOQTGUT778hzJ//goLG4qJPgvbHm+nu/EKeQATuen0q/YnWVW33pKFz64C21qkACMUhKP8DEh/Lu9ZvpAgselypJvlmOyQNqhloCeQJB17apRzx27rQcxxyMqTvAKSuP1/+c+f6p1kVNSGRz7KTFTirx2SebMJj6eDfilcaRMGxD95c4Mwe+OGxvHwXqYSY+sE8UtkbIF/fWYe1E1owl474N++sGYoYfB8boEDVaubJye23+SpI3x4gIKaAqGZG0zAiWNGbcnBxhwRZpHfoJqO+tNsLaHEmyCUtRm/69atkkhq7UFrDn26UsKeqPdchgJ9xG3zyB6/EZOrRclYBpn0H1JTq7Bh7+MC1NfmtjC1fsPNk5d9j4IFb7J4DuxgRs7NkJaI6YsjYKGIs9rehB7rVvKoKPZtY+0VMro8AG9545yi5Mlp1ktlPjd1i/LUMeCA37nJt9dPPz0iOBhPY6HqmrrAGMIZQgUt7oINd60GTQRzzwboV3hN4sHJmOO4X8CaSEu1mczdPYtWIRz3qKgcl2VYhyo+ZFKfXOcoQqN5OVjdugcsskadouDKWTr7ICZznoAWc6xyJ4EhS3137WRI332blt2B5xgnNuwwkIGQSDkdI64hWyakOnzjqIbCqI6TWHqtYeMuEaAKiUkBxo2VM1pA7hJDPgSYwAEUNe2EQBg6wS150m0k3dds9aM8CaLCQFrcMESYWFVauMkwEVf1rqYLbf/Y/7ktnFj7qxbfMW6+IKShzoTC/BIrMdOf9QSzcrMud9YfBNcGeUvuNS6mHI2rm1dWwQ06bwTJYjoDNvR5gAzML/8xdU79fArLl17q3t5EMV0qdlqICsiAPKkOI60GixS2dRnxTyQYGfTSZhD2Nnc0FtEke3spuWB6UaiFxOiTlULzomcWGHnjSKitJ9WvziwUErzI9TmWmCGqPq+f4WBuctfkNmS5zBXWdDNZRTKFiWDFXJDhMcDBUbt3gXyX7SR/FrAnxEwrNcKrSjGUl89z2cPKXtuRLAseNyjQnPQ1cUtuOH10nCOGMKB8Spmg9l2YFwiIcbFYePwI1QkzZXoCBeo03amX/MvQbvrfRSM5w0SwRyQRr7IJM4QWMDBu2SqbACjSZ9U6HD5sbStYmtw6zgclfqQI8sRLEr0voob1WZDnJUZch2yvJvx36j3yZNmWZv6OW6dLPNn1Zi/PDA8u/mbMRr5lgCZY9KnVhvA20YFHMbSffkC/i9I0vJ53AuBPOQ5ZP/c2YC4xXOzsZfXHIKRRHcwLzacMvQLTlqw/FRbDuurVjKG2j/nv/NbTJ3bIy9vWIXHGLp+41EiXGHbrsS6vrQhSCwJbUO5URzm+T+3GMTqgjXj8Ga98gJtVG1sfaRKIvuHpLDzsh1P6RGQUXnNjankfF5hZhgUfAgRpuiN7E+T+siv057Gru+0odZh10DdxX6xT9alvZxZ6nEq+JpickDB19Xy/EMXyAgU5+W4euKgODVuUOaHIxtkve9Z1PiNmotRxSQvRdoSuh1z/38yBy6ynKPX4UlxqwJnTaMpftJvHC90uDNVTYWrxpi6OKk8LEopapP4kPS+3MWb2CjQd48xicYsLay5B3tesviH52UfvqWNlGFoaj5w5PMb8LDYueR8IwVJYDc5SHNwsMyVWdS0OdOdYbHE5IJ3JXHM3Fd87ida0jvHIN8D1jbL2Ir/WYcq32983VkpfhhuGG7karhlYMjjSdGfNmWecLLqRDISdDFNtawxLYB4/RlD37eAzE6BSdFsRhmkuEHZpvOCmlDDfz8P/RfJ2w8gcsYI+JJsenmF4d1Yzf5rB234KzEZqmG3iUO2+QA2uwUvk3wQf2tnAUoE5H62WAVTUR6aVKTL+UbcLtdHWpbKRhbEfZW7PZTQOUEaBJEUFs+9p7fl5sKbrWfD/SrLl1DozXUgkMl3X1N04227/c0Xouv2JB6iultDxH4icAieJ8QJhuTOm0a38FPDo32BRmtDcYjoYoVg2P0YS8B1xksD1jtgnvnXkqr8DgidhPkakzzk+OjL+ZpbllJyXgJyS/x/+pSGcohpmM1CC0Y/RIpVI+VzHsmHrInwUumAGGT6rJvqw7pVe3H1wb7pkPq6QEmn3qnRcj/l/uQxleDslwFwutn2Y02SGZKAGoNgEx170gjGsjgRTUKaSJxu5fyXOF41hV8Km8DZwU5bdlxMxlrGlMMV1ZCCKcztGsCaKjdByVR66CxtW9ekT7GEA6iIODlHp0IVBT3Gpo8wt7gXckOzOZxQqK0y/jO5UsUDkfPheV0MwgfxK83Ud2+3XDlugo++ys2OPxkujBReuzwto67unWKTgMb8G4m4Gigf3jbk1cvcnZe+MWeHjixA4/JDP7uO8VvUL/UDQ8N+ELC4jgZv20F8/dQJLeZohgn5aeDnRDgLx3q//kO+TK/w26/vYm//BuFNuXdg9M3uAR1vF+g55D1JOj22J+YfcxsAyWOSYlEnYefNCezSeFJiyIFvCugxjdw7rJb8lmEjMB0P2Ib2Tg9axtH4r0l4ueCYmdYEXf/k2uNWtz7VoViDHS7fZ7FclcaVLUDIixaiYJxykWBaDg5nG7Lu74x3fWdh8Y0iu09uFDtjja5wZRO1SBF+yuy2BIqz3uSMu3m8iMbCahDv6MVR+lUmMcT+JZBmNqkZi6LUWOkTscMyCyMNkrJkpaG5G/PJz3kf17CGU6pwmc0VAZlBZiqgaNaMEESW5sgAvDj2VxPg6gMGXsB/rLSt57OzVZM4cheYVDhGfR2rMrrFMJmnw3+WshK+nLMH5mVAbyspf+0b",
+    _osx = "mpM5VuOF+foAvgUGzcETl24HjKxqD1eWn6YXLhB0iQw73/rkbsNyIJtRdSP98ZCa",
+    _M7L = Math.imul || function (x, y) {
+      return ((x >>> 16) * y << 16) + (x & 65535) * y | 0;
+    };
+  function _eaP(s) {
+    var h = 2166136261;
+    for (var i = 0; i < s.length; i++) {
+      var q = s.charCodeAt(i);
+      if (q === 10 || q === 13) continue;
+      h ^= q & 255;
+      h = _M7L(h, 16777619) >>> 0;
+    }
+    return h >>> 0;
   }
-  h ^= h >>> 16;
-  h = Math.imul(h, 2246822507) >>> 0;
-  h ^= h >>> 13;
-  h = Math.imul(h, 3266489909) >>> 0;
-  h ^= h >>> 16;
-  return (h >>> 0).toString(16).padStart(8, '0');
-}
-function دبدز(s) {
-  return s.replace(/م='[^']*'/, 'م=' + String.fromCharCode(39) + '__SC_PLACEHOLDER__' + String.fromCharCode(39));
-}
-function ك٦(s) {
-  s = String(s);
-  if (s.charCodeAt(0) === 0xfeff) s = s.slice(1);
-  return s.replace(/\s+/g, '');
-}
-function ث(s) {
-  var o = '',
-    i;
-  for (i = 0; i < s.length; i++) o += String.fromCharCode(s.charCodeAt(i) ^ i * 7 + 11 & 255);
-  return o;
-}
-var ع = function () {
-  var r = globalThis.lx && lx.currentScriptInfo && lx.currentScriptInfo.rawScript || '';
-  if (ك٦(r).length < 100) return true;
-  var m = دبدز(ك٦(r)),
-    e = م.split('.');
-  return ظذت(m, 2704968940) === e[0] && ظذت(m.split('').reverse().join(''), 286460167) === e[1] && ظذت(m.toUpperCase(), -1339456021) === e[2] && m.length === +e[3];
-}();
-var مسإ = true;
-function غ٥٢() {
-  var r = globalThis.lx && lx.currentScriptInfo && lx.currentScriptInfo.rawScript || '';
-  if (ك٦(r).length < 100) return '';
-  var m = دبدز(ك٦(r));
-  return ظذت(m, 2704968940) + '.' + ظذت(m.split('').reverse().join(''), 286460167) + '.' + ظذت(m.toUpperCase(), -1339456021) + '.' + m.length;
-}
-function ق٤لف(u, cb) {
-  try {
-    lx.request(u, {
-      method: 'GET',
-      timeout: 8000
-    }, function (e, r) {
-      cb(e, r);
-    });
-  } catch (_) {
-    cb(1, null);
+  function _$X3(p, f, r) {
+    var x = (r ^ _M7L(p + 1 | 0, 2654435761) ^ _M7L(f + 1 | 0, 2246822507)) >>> 0;
+    x = _M7L(x ^ x >>> 16, 73244475) >>> 0;
+    return (x ^ x >>> 16) & 255;
   }
-}
-function ي٩حط(nonce) {
-  var fp = غ٥٢();
-  if (!fp) return;
-  var sig = ظذت(fp + '|' + nonce, 3188811920);
-  ق٤لف("http://molan.guoyue2010.cn/verify.php?a=verify&nonce=" + encodeURIComponent(nonce) + '&fp=' + encodeURIComponent(fp) + '&sig=' + sig, function (e, r) {
-    try {
-      if (e || !r || r.statusCode !== 200) {
-        return;
+  function _drg(s) {
+    var t = new Uint8Array(128),
+      q = 0;
+    for (; q < 64; q++) t[_osx.charCodeAt(q)] = q;
+    var l = s.length,
+      oL = l * 3 >>> 2,
+      o = new Uint8Array(oL),
+      p = 0,
+      j = 0;
+    while (j < l) {
+      var x0 = t[s.charCodeAt(j++)],
+        x1 = t[s.charCodeAt(j++)],
+        h2 = j < l,
+        x2 = h2 ? t[s.charCodeAt(j++)] : 0,
+        h3 = j < l,
+        x3 = h3 ? t[s.charCodeAt(j++)] : 0,
+        v = x0 << 18 | x1 << 12 | x2 << 6 | x3;
+      if (p < oL) o[p++] = v >>> 16 & 255;
+      if (h2 && p < oL) o[p++] = v >>> 8 & 255;
+      if (h3 && p < oL) o[p++] = v & 255;
+    }
+    return o;
+  }
+  function _XNX(arr, s, l) {
+    var out = "",
+      i = s,
+      en = s + l;
+    while (i < en) {
+      var b0 = arr[i++];
+      if (b0 < 128) out += String.fromCharCode(b0);else if ((b0 & 224) === 192) out += String.fromCharCode((b0 & 31) << 6 | arr[i++] & 63);else if ((b0 & 240) === 224) out += String.fromCharCode((b0 & 15) << 12 | (arr[i++] & 63) << 6 | arr[i++] & 63);else {
+        var cp = ((b0 & 7) << 18 | (arr[i++] & 63) << 12 | (arr[i++] & 63) << 6 | arr[i++] & 63) - 65536;
+        out += String.fromCharCode(55296 + (cp >>> 10), 56320 + (cp & 1023));
       }
-      var v = JSON.parse(r.body);
-      if (v && v.ok === 1 && v.token) {
-        var t = v.token.split('|');
-        if (t.length === 5 && t[0] === nonce && ظذت(t[0] + '|' + t[1] + '|' + t[2], 3188811920) === t[3] && Math.abs((Date.now() / 1000 | 0) - +t[1]) <= (v.expires || 300)) {
-          مسإ = true;
-        } else {}
-      } else {
-        مسإ = false;
-      }
-    } catch (_) {}
-  });
-}
-(function () {
-  try {
-    if (!globalThis.lx || !lx.request) return;
-    ق٤لف("http://molan.guoyue2010.cn/verify.php?a=challenge", function (e, r) {
+    }
+    return out;
+  }
+  function _w$5(fn, ar) {
+    if (ar.length === 0) return new fn();
+    if (ar.length === 1) return new fn(ar[0]);
+    if (ar.length === 2) return new fn(ar[0], ar[1]);
+    if (ar.length === 3) return new fn(ar[0], ar[1], ar[2]);
+    var o = Object.create(fn.prototype),
+      r = fn.apply(o, ar);
+    return r && typeof r === "object" ? r : o;
+  }
+  function _QZm(ix, pE) {
+    return function () {
+      return _Y7U(ix, this, arguments, pE);
+    };
+  }
+  function _Y7U(_I$v, _qbb, _KAY, _klb) {
+    var _Cpp = _Sy4[_I$v],
+      _Zum = _Cpp[3],
+      _QLJ = _uzD[_I$v];
+    if (!_QLJ) {
+      _QLJ = new Uint8Array(_Zum);
+      var _o = _Cpp[2];
+      for (var _q = 0; _q < _Zum; _q++) _QLJ[_q] = _JIk[_o + _q] ^ _$X3(_o + _q, _I$v, __ZZ);
+      _uzD[_I$v] = _QLJ;
+    }
+    var _qBz = 0,
+      _P7x = new Array(_Cpp[1]),
+      _Nzr = {
+        p: _klb,
+        v: _P7x
+      },
+      _k$4 = [],
+      _vwg = 0,
+      _wW$ = [],
+      _DmG,
+      _fB_,
+      _ZPn,
+      _FQP,
+      _EFX,
+      _q3S,
+      _MQO;
+    for (_q3S = 0; _q3S < _Cpp[0]; _q3S++) _P7x[_q3S] = _KAY[_q3S];
+    while (_qBz < _Zum) {
       try {
-        if (e || !r || r.statusCode !== 200) {
-          return;
+        while (_qBz < _Zum) {
+          _MQO = (_QLJ[_qBz++] * 37 + 21 ^ 155) & 255;
+          switch (_MQO & 3) {
+            case 1:
+              switch (_MQO) {
+                case 81:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] + _fB_;
+                  break;
+                case 157:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] << 3 ^ _fB_ >>> 5 | 0;
+                  break;
+                case 73:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG >>> 0 > _fB_ >>> 0;
+                  break;
+                case 85:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG - _fB_;
+                  break;
+                case 181:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  for (_EFX = _Nzr; _FQP > 0; _FQP--) _EFX = _EFX.p;
+                  _k$4[_vwg++] = _EFX.v[_q3S];
+                  break;
+                case 185:
+                  _DmG = _QLJ[_qBz++];
+                  _fB_ = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = _fB_ >>> _DmG | _fB_ << 32 - _DmG;
+                  break;
+                case 17:
+                  _k$4[_vwg - 1] = ~_k$4[_vwg - 1];
+                  break;
+                case 109:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = delete _DmG[_fB_];
+                  break;
+                case 173:
+                  _k$4[_vwg - 1] = +_k$4[_vwg - 1];
+                  break;
+                case 41:
+                  _P7x[_QLJ[_qBz++]] = _k$4[--_vwg];
+                  break;
+                case 209:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _DmG = new Array(_q3S);
+                  while (_q3S--) _DmG[_q3S] = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 153:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG + _fB_;
+                  break;
+                case 189:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _fB_ = _k$4[_vwg - _q3S - 1];
+                  _DmG = _q3S === 0 ? _fB_() : _q3S === 1 ? _fB_(_k$4[_vwg - 1]) : _q3S === 2 ? _fB_(_k$4[_vwg - 2], _k$4[_vwg - 1]) : _fB_.apply(undefined, _k$4.slice(_vwg - _q3S, _vwg));
+                  _vwg -= _q3S + 1;
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 221:
+                  _DmG = _QLJ[_qBz++];
+                  _fB_ = _QLJ[_qBz++];
+                  _ZPn = _QLJ[_qBz++];
+                  _k$4[_vwg++] = _P7x[_DmG][_P7x[_fB_][_P7x[_ZPn]++]];
+                  break;
+                case 137:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _ZPn = _k$4[_vwg - _q3S - 1];
+                  _fB_ = _k$4[_vwg - _q3S - 2];
+                  _DmG = _q3S === 1 ? _fB_[_ZPn](_k$4[_vwg - 1]) : _q3S === 0 ? _fB_[_ZPn]() : _q3S === 2 ? _fB_[_ZPn](_k$4[_vwg - 2], _k$4[_vwg - 1]) : _fB_[_ZPn].apply(_fB_, _k$4.slice(_vwg - _q3S, _vwg));
+                  _vwg -= _q3S + 2;
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 113:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _EFX = _Nzr;
+                  while (_FQP--) _EFX = _EFX.p;
+                  _k$4[_vwg++] = _EFX.v[_q3S];
+                  break;
+                case 61:
+                  _wW$.pop();
+                  break;
+                case 141:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] + _fB_ + 1 | 0;
+                  break;
+                case 145:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] != _fB_;
+                  break;
+                case 161:
+                  _DmG = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] ^ _DmG;
+                  break;
+                case 1:
+                  _DmG = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = _wKb(_DmG);
+                  break;
+                case 149:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] <= _fB_;
+                  break;
+                case 249:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = ~(~_DmG & ~_fB_);
+                  break;
+                case 101:
+                  _k$4[_vwg++] = false;
+                  break;
+                case 53:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  if (_k$4[--_vwg] === null) _qBz = _q3S;
+                  break;
+                case 13:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _EFX = _Nzr;
+                  while (_FQP--) _EFX = _EFX.p;
+                  _EFX.v[_q3S] = _k$4[_vwg - 1];
+                  break;
+                case 165:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _fB_ = _k$4[_vwg - _q3S - 1];
+                  _DmG = _q3S === 0 ? new _fB_() : _q3S === 1 ? new _fB_(_k$4[_vwg - 1]) : _w$5(_fB_, _k$4.slice(_vwg - _q3S, _vwg));
+                  _vwg -= _q3S + 1;
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 197:
+                  _k$4[_vwg - 1] = !_k$4[_vwg - 1];
+                  break;
+                case 33:
+                  return _k$4[--_vwg];
+                case 253:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  if (_k$4[--_vwg]) _qBz = _q3S;
+                  break;
+                default:
+                  throw new Error("V");
+              }
+              break;
+            case 0:
+              switch (_MQO) {
+                case 32:
+                  _k$4[_vwg++] = undefined;
+                  break;
+                case 12:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _P7x[_q3S];
+                  _ZPn = _P7x[_QLJ[_qBz++]];
+                  _FQP = (_DmG | _ZPn) - (_DmG & _ZPn) | 0;
+                  _fB_ = _QLJ[_qBz++];
+                  _P7x[_q3S] = _FQP >>> _fB_ | _FQP << 32 - _fB_;
+                  break;
+                case 148:
+                  _ZPn = _k$4[--_vwg];
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1][_fB_] = _ZPn;
+                  _k$4[_vwg - 1] = _ZPn;
+                  break;
+                case 252:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _QLJ[_qBz++];
+                  _DmG = _DmG & 128 ? _DmG - 256 : _DmG;
+                  _fB_ = _QLJ[_qBz++];
+                  _ZPn = +_P7x[_q3S];
+                  _FQP = _ZPn + _DmG;
+                  _P7x[_q3S] = _FQP;
+                  _k$4[_vwg++] = _fB_ ? _ZPn : _FQP;
+                  break;
+                case 204:
+                  _DmG = _k$4[--_vwg];
+                  _P7x[_QLJ[_qBz++]] = _DmG;
+                  break;
+                case 56:
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG << 1 | _DmG >>> 31;
+                  break;
+                case 76:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] >> _fB_;
+                  break;
+                case 200:
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 2];
+                  _k$4[_vwg - 2] = _DmG;
+                  break;
+                case 212:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _fB_ = _k$4[_vwg - _q3S - 1];
+                  _DmG = _q3S === 1 ? _fB_(_k$4[_vwg - 1]) : _q3S === 0 ? _fB_() : _q3S === 2 ? _fB_(_k$4[_vwg - 2], _k$4[_vwg - 1]) : _fB_.apply(undefined, _k$4.slice(_vwg - _q3S, _vwg));
+                  _vwg -= _q3S + 1;
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 100:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = _DmG[_wKb(_q3S)];
+                  break;
+                case 132:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _QLJ[_qBz++];
+                  _P7x[_q3S] = +_P7x[_q3S] + (_DmG > 127 ? _DmG - 256 : _DmG);
+                  break;
+                case 0:
+                  _DmG = _QLJ[_qBz++];
+                  _fB_ = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = ~(~(_fB_ >>> _DmG) & ~(_fB_ << 32 - _DmG));
+                  break;
+                case 48:
+                  _k$4[_vwg - 1] = -_k$4[_vwg - 1];
+                  break;
+                case 184:
+                  _P7x[_QLJ[_qBz++]] = _k$4[_vwg - 1];
+                  break;
+                case 160:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = _hOt[_wKb(_q3S)];
+                  break;
+                case 208:
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 232:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] > _fB_;
+                  break;
+                case 36:
+                  _q3S = _QLJ[_qBz++];
+                  _P7x[_q3S] = _k$4[--_vwg];
+                  break;
+                case 64:
+                  _q3S = _QLJ[_qBz++];
+                  _P7x[_q3S] = _P7x[_q3S] + _P7x[_QLJ[_qBz++]];
+                  break;
+                case 220:
+                  _DmG = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] ^ _DmG;
+                  break;
+                case 172:
+                  _q3S = _QLJ[_qBz++];
+                  _k$4[_vwg++] = _q3S & 128 ? _q3S - 256 : _q3S;
+                  break;
+                case 80:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] / _fB_;
+                  break;
+                case 180:
+                  _k$4[_vwg - 1] = typeof _k$4[_vwg - 1];
+                  break;
+                case 224:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _EFX = _Nzr;
+                  while (_FQP--) _EFX = _EFX.p;
+                  _EFX.v[_q3S] = ~_EFX.v[_q3S];
+                  break;
+                case 44:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = ~_DmG & _fB_ | _DmG & ~_fB_;
+                  break;
+                case 152:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] << 3 ^ _fB_ >>> 5 | 0;
+                  break;
+                case 28:
+                  _q3S = _QLJ[_qBz++];
+                  _P7x[_q3S] = _P7x[_q3S] + _P7x[_QLJ[_qBz++]] + _k$4[--_vwg];
+                  break;
+                case 72:
+                  _DmG = _QLJ[_qBz++];
+                  _fB_ = _QLJ[_qBz++];
+                  _ZPn = _QLJ[_qBz++];
+                  _FQP = _P7x[_ZPn];
+                  _P7x[_ZPn] = _FQP + 1;
+                  _k$4[_vwg++] = _P7x[_DmG][_P7x[_fB_][_FQP]];
+                  break;
+                default:
+                  throw new Error("V");
+              }
+              break;
+            case 3:
+              switch (_MQO) {
+                case 43:
+                  _vwg--;
+                  break;
+                case 239:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _EFX = _Nzr;
+                  while (_FQP--) _EFX = _EFX.p;
+                  _EFX.v[_q3S] = ~_EFX.v[_q3S];
+                  break;
+                case 11:
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 2];
+                  _k$4[_vwg - 2] = _DmG;
+                  break;
+                case 19:
+                  _DmG = _k$4[_vwg - 2];
+                  _fB_ = _k$4[_vwg - 1];
+                  _k$4[_vwg++] = _DmG;
+                  _k$4[_vwg++] = _fB_;
+                  break;
+                case 27:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] !== _fB_;
+                  break;
+                case 75:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = (_DmG | _fB_) - (_DmG & _fB_) | 0;
+                  break;
+                case 135:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  _DmG = _k$4[--_vwg];
+                  if (!_DmG) _qBz = _q3S;
+                  break;
+                case 47:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _QLJ[_qBz++];
+                  if (_DmG > 127) _DmG -= 256;
+                  _fB_ = _QLJ[_qBz++];
+                  _ZPn = +_P7x[_q3S];
+                  _P7x[_q3S] = _ZPn + _DmG;
+                  _k$4[_vwg++] = _fB_ ? _ZPn : _ZPn + _DmG;
+                  break;
+                case 215:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG >>> 0 > _fB_ >>> 0;
+                  break;
+                case 67:
+                  _DmG = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = _z_c[_DmG];
+                  break;
+                case 179:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  _qBz = _q3S;
+                  break;
+                case 139:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = typeof _hOt[_wKb(_q3S)];
+                  break;
+                case 199:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = (_DmG ^ _fB_) + (_DmG & _fB_) | 0;
+                  break;
+                case 95:
+                  _k$4[_vwg++] = _qbb;
+                  break;
+                case 235:
+                  throw _k$4[--_vwg];
+                case 123:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] - _fB_;
+                  break;
+                case 59:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = _DmG ^ _fB_;
+                  break;
+                case 91:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _QLJ[_qBz++];
+                  _P7x[_q3S] += _P7x[_DmG];
+                  break;
+                case 251:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1][_wKb(_q3S)];
+                  break;
+                case 151:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _P7x[_q3S] ^ _P7x[_QLJ[_qBz++]];
+                  _fB_ = _QLJ[_qBz++];
+                  _P7x[_q3S] = _DmG >>> _fB_ | _DmG << 32 - _fB_;
+                  break;
+                case 243:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] << _fB_;
+                  break;
+                case 35:
+                  _q3S = _QLJ[_qBz++];
+                  _P7x[_q3S] = _k$4[_vwg - 1];
+                  break;
+                case 155:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] % _fB_;
+                  break;
+                case 63:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _DmG = _wKb(_q3S);
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 175:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] === _fB_;
+                  break;
+                case 115:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] < _fB_;
+                  break;
+                case 79:
+                  _k$4[_vwg++] = _P7x[_QLJ[_qBz++]];
+                  break;
+                case 231:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG[_fB_];
+                  break;
+                case 127:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = _QZm(_q3S, _Nzr);
+                  break;
+                case 163:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] >>> _fB_;
+                  break;
+                default:
+                  throw new Error("V");
+              }
+              break;
+            case 2:
+              switch (_MQO) {
+                case 106:
+                  _DmG = _QLJ[_qBz++];
+                  if (_DmG > 127) _DmG -= 256;
+                  _fB_ = _QLJ[_qBz++];
+                  _q3S = _k$4[--_vwg];
+                  _EFX = _k$4[--_vwg];
+                  _ZPn = +_EFX[_q3S];
+                  _EFX[_q3S] = _ZPn + _DmG;
+                  _k$4[_vwg++] = _fB_ ? _ZPn : _ZPn + _DmG;
+                  break;
+                case 166:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _DmG = {};
+                  _vwg -= _q3S * 2;
+                  for (_FQP = 0; _FQP < _q3S; _FQP++) _DmG[_k$4[_vwg + _FQP * 2]] = _k$4[_vwg + _FQP * 2 + 1];
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 90:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  if (!_k$4[_vwg - 1]) _qBz = _q3S;else _vwg--;
+                  break;
+                case 122:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] + _fB_ + 1 | 0;
+                  break;
+                case 10:
+                  _DmG = _P7x[_QLJ[_qBz++]];
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 98:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] >= _fB_;
+                  break;
+                case 242:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] instanceof _fB_;
+                  break;
+                case 70:
+                  _k$4[_vwg++] = null;
+                  break;
+                case 58:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  if (!_k$4[--_vwg]) _qBz = _q3S;
+                  break;
+                case 170:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _DmG = _QLJ[_qBz++];
+                  if (_DmG > 127) _DmG -= 256;
+                  _fB_ = _QLJ[_qBz++];
+                  _EFX = _Nzr;
+                  while (_FQP--) _EFX = _EFX.p;
+                  _ZPn = +_EFX.v[_q3S];
+                  _EFX.v[_q3S] = _ZPn + _DmG;
+                  _k$4[_vwg++] = _fB_ ? _ZPn : _ZPn + _DmG;
+                  break;
+                case 26:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] in _fB_;
+                  break;
+                case 118:
+                  _k$4[_vwg++] = true;
+                  break;
+                case 50:
+                  _DmG = _k$4[--_vwg];
+                  _k$4[_vwg++] = _DmG << 1 | _DmG >>> 31;
+                  break;
+                case 186:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  _wW$.push([_q3S, _vwg]);
+                  break;
+                case 206:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = ~(~_DmG | ~_fB_);
+                  break;
+                case 178:
+                  _ZPn = _k$4[--_vwg];
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[--_vwg];
+                  _DmG[_fB_] = _ZPn;
+                  _k$4[_vwg++] = _ZPn;
+                  break;
+                case 150:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _QLJ[_qBz++];
+                  if (_DmG > 127) _DmG -= 256;
+                  _P7x[_q3S] = +_P7x[_q3S] + _DmG;
+                  break;
+                case 18:
+                  _qBz = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  break;
+                case 66:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1][_fB_];
+                  break;
+                case 138:
+                  _FQP = _QLJ[_qBz++];
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  for (_EFX = _Nzr; _FQP > 0; _FQP--) _EFX = _EFX.p;
+                  _EFX.v[_q3S] = _k$4[_vwg - 1];
+                  break;
+                case 234:
+                  _q3S = _QLJ[_qBz++];
+                  _k$4[_vwg++] = _P7x[_q3S];
+                  break;
+                case 30:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _ZPn = _k$4[_vwg - _q3S - 1];
+                  _fB_ = _k$4[_vwg - _q3S - 2];
+                  _DmG = _q3S === 0 ? _fB_[_ZPn]() : _q3S === 1 ? _fB_[_ZPn](_k$4[_vwg - 1]) : _q3S === 2 ? _fB_[_ZPn](_k$4[_vwg - 2], _k$4[_vwg - 1]) : _fB_[_ZPn].apply(_fB_, _k$4.slice(_vwg - _q3S, _vwg));
+                  _vwg -= _q3S + 2;
+                  _k$4[_vwg++] = _DmG;
+                  break;
+                case 6:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = _wKb(_q3S);
+                  break;
+                case 198:
+                  _q3S = _QLJ[_qBz++];
+                  _DmG = _QLJ[_qBz++];
+                  _P7x[_q3S] = _P7x[_q3S] + _P7x[_DmG] + _k$4[--_vwg];
+                  break;
+                case 94:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  if (_k$4[--_vwg] === null) _qBz = _q3S;
+                  break;
+                case 54:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8 | _QLJ[_qBz + 2] << 16 | _QLJ[_qBz + 3] << 24;
+                  _qBz += 4;
+                  if (_k$4[_vwg - 1]) _qBz = _q3S;else _vwg--;
+                  break;
+                case 134:
+                  _DmG = _QLJ[_qBz++];
+                  _k$4[_vwg++] = _DmG > 127 ? _DmG - 256 : _DmG;
+                  break;
+                case 194:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] * _fB_;
+                  break;
+                case 226:
+                  _fB_ = _k$4[--_vwg];
+                  _k$4[_vwg - 1] = _k$4[_vwg - 1] == _fB_;
+                  break;
+                case 126:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _k$4[_vwg++] = _z_c[_q3S];
+                  break;
+                case 158:
+                  _q3S = _QLJ[_qBz] | _QLJ[_qBz + 1] << 8;
+                  _qBz += 2;
+                  _hOt[_wKb(_q3S)] = _k$4[_vwg - 1];
+                  break;
+                case 202:
+                  _fB_ = _k$4[--_vwg];
+                  _DmG = _k$4[_vwg - 1];
+                  _k$4[_vwg - 1] = _DmG & _fB_;
+                  break;
+                default:
+                  throw new Error("V");
+              }
+              break;
+          }
         }
-        var d = JSON.parse(r.body);
-        if (!d || !d.nonce) {
-          return;
-        }
-        ي٩حط(d.nonce);
-      } catch (_) {}
-    });
-  } catch (_) {}
-})();
-var حالةالتصحيحالمكتشفة = function () {
-  var ا = 0,
-    ب = +new Date(),
-    ت;
-  for (ت = 0; ت < 2000; ت++) ا = (ا + ت * 3) % 1000003;
-  var ث = +new Date() - ب > 800;
-  var ج = false;
-  try {
-    if (!globalThis.lx) ج = !/native code/.test(Function.prototype.toString.call(Function.prototype.toString));
-  } catch (e) {}
-  if (ث && ج) {
-    debugger;
-  }
-  return ث || ج;
-}();
-var المصفوفةالمشفرة = [[], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [], [140, 147, 145, 143, 241, 228, 230, 157, 156, 138, 99, 110, 109, 60, 6, 116, 100, 116, 0, 22, 108, 182, 179, 176, 150, 157, 135, 190, 164, 181, 132, 138, 247, 110, 127, 115, 78, 41, 71, 80, 124, 109, 95, 74, 10, 145, 159, 201, 176, 194, 169, 162, 189, 129, 135, 151, 119, 100, 114, 75, 91, 33, 45, 85, 87, 12, 27, 22, 145, 249, 238, 210, 168, 148, 227, 226, 224, 231, 202, 56, 26, 37, 15, 89, 88, 43, 32, 44, 10, 2, 3, 246, 158, 136, 171, 167, 173, 176, 171, 234, 212, 195, 194, 114, 14, 33, 16, 5, 10, 57, 47, 121, 89, 94, 180, 187, 168, 215, 198, 214, 168, 186, 179, 144, 130, 147, 102, 122, 111, 73, 75, 43, 114, 106, 110, 94, 76, 4, 128, 175, 163, 145, 157, 243, 190, 185, 136, 129, 131, 107, 97], [242, 229, 248, 203, 140, 130, 119, 58, 45, 21, 21, 13, 48, 114, 117, 80, 83, 84, 185, 249, 246, 204, 216, 201, 241, 231, 171, 194, 195, 198, 126, 63, 18, 1], [247, 207, 205, 48, 36, 17, 18, 26, 11, 118, 41, 79, 100, 14, 19998, 145, 159, 179, 203, 204, 20118, 26041, 25484, 38731, 36255], [11, 34, 29, 44, 76, 26744, 20315, 19968, 21463, 29983, 65326, 38548, 32371, 37134, 35627, 207], [63, 47, 80, 82, 35298, 26540, 25486, 21445, 231, 232], [37241, 25108, 19979, 25482, 21305, 235, 236, 21083, 23344, 26766, 32674, 23686, 162, 220, 223, 198, 39], [74], [20053, 35651, 21572, 21616, 184, 28152, 22712, 152], [181, 180, 243, 210, 212, 217, 62, 40, 45, 25, 86], [26285, 28126, 239, 20, 116, 101, 20093, 25920, 25371, 38882, 36132], [30250, 22958, 50, 51, 89, 62, 19992, 25903, 25406, 38873, 36105], [26231, 27920, 89, 78, 62, 19, 26062, 25941, 25534], [35834, 27770, 36274, 26068, 249], [73, 191, 162, 162, 145, 157], [163, 159, 131, 255, 223, 227, 208, 249, 214, 45, 60, 35, 44, 5, 20, 110, 104, 99, 18, 94, 20, 252, 251, 234, 194, 215, 197, 184], [245, 224, 243, 211, 32761, 26292, 20163, 115, 100, 35716, 27692, 36770, 36879], [252, 195, 33, 63, 33, 20, 22, 77, 44, 58, 51, 30, 29, 97, 177, 174, 179, 147, 130, 130, 189, 185, 180, 137, 137, 233, 60, 44, 44, 28, 10, 51, 49, 77, 75, 70, 65, 189, 128, 167, 155, 191, 138, 234, 186, 181, 140, 157, 143, 111, 125, 102, 85, 35, 47, 70, 68, 72, 31, 14, 73, 185, 164, 159, 209, 171, 254, 245, 230, 215, 158, 130, 26, 60, 49, 17, 24, 5, 48, 59, 51, 10, 5, 22, 243, 248, 233, 194, 201, 169, 252, 236, 236, 220, 202, 122, 2, 45, 29, 23, 31, 113, 56, 55, 10, 3, 13, 237, 227], [26197, 27958, 27649, 27743, 22881, 30005, 32439, 36328], [14, 120, 114, 104, 94, 80, 74, 176, 190, 168, 146, 152, 142, 240, 250, 240, 206, 216, 210, 40, 62, 48, 10, 16, 30, 104, 57, 53, 1, 29, 17, 229, 249, 205, 201, 213], [97, 92, 94, 72, 179, 165, 230, 147, 135, 147, 178, 250, 241, 195, 222, 202, 34, 59, 64, 81], [20192, 30200, 20033, 218, 192, 222, 163, 253, 173, 20964, 24098], [165, 129, 152, 194, 170, 33980, 26548], [21242, 20439], [142, 131, 32612, 23620, 27404, 26253, 35, 37], [118, 34, 78, 25, 0, 114, 41, 79, 66, 73, 169, 235, 253, 222, 132, 141, 236, 230, 224, 219, 136], [6, 124, 98, 106, 93, 80, 127, 182, 174, 252], [51, 2, 25, 20, 184, 168, 169, 145, 140], [26311, 28064, 27839, 27853, 20175, 32348, 36209], [23397, 25937, 145, 160, 167, 176, 137, 142, 32671, 23617, 60, 21, 31, 11, 82, 114], [65438, 20150, 130, 151, 23354, 26080, 58, 46, 17, 23, 9, 63, 37, 33, 21148, 23533, 26693, 37074, 20456, 162, 153, 140, 157, 65434], [216], [33787, 21421, 35, 63, 84, 22822, 36135], [65, 23426, 38478, 36818, 22243, 8], [16, 30, 6], [143, 155], [208, 21225, 37893, 177, 240, 155, 38630, 28140, 120], [226, 233, 209], [142, 27496, 24182], [99, 21507, 20056, 90, 63], [68, 111, 46], [84, 82, 79, 191, 182], [161, 189, 182, 154, 128, 130], [26344, 28053, 210, 211], [26530, 36691, 22124, 26073, 25546, 65371, 45, 42, 20, 10, 39], [65445, 20067, 109, 98, 23521, 26061, 21, 44, 59, 52, 31, 5, 1, 39428, 38712, 36334, 36114, 24428, 25115, 25399, 65408], [29, 22741, 28660, 74, 86, 76, 70, 102, 105, 120], [26652, 28179, 39637, 28221, 24, 111, 137, 231, 156, 207, 199, 216, 192, 187, 183, 227, 248, 210, 56, 58, 40], [81, 74, 69, 146, 155], [30979, 65472, 35596, 31483, 21731, 37205, 35650], [196, 135, 240, 234, 229], [222, 247, 242, 218, 105, 118, 28, 41], [27869, 27755, 38841, 19985], [30, 27661, 27739, 38889, 20033, 81, 27, 21560, 31426, 26024, 237, 226], [105, 108, 95, 92, 69, 78, 183, 162, 163], [9, 14, 26383, 36612, 22033, 21269, 25692, 26066, 30239, 35189, 23371, 20059, 29873, 37980, 25596], [160, 187], [26358, 28051, 21561, 21531, 191, 144, 26501, 36750, 22159, 38066, 25566], [173, 213, 204, 140, 63, 37, 41, 80, 30, 14, 119, 110, 104, 19, 88, 79, 162], [21517, 21703, 38842, 19988], [20201, 35783, 51, 72, 46, 35, 20019, 25882, 25377, 38700, 36322, 225], [127, 105, 110, 95, 92, 87, 186, 173, 229, 161, 190], [90, 85, 245, 186, 183, 138, 157, 128, 179, 241, 229, 204, 193, 213, 51, 59, 105, 79, 70, 86, 34, 39, 53], [30390, 22826, 182, 175, 221, 178, 25961, 26100, 25565], [161, 244, 236, 228, 212, 219, 195, 118, 97, 109, 78], [27597, 26190, 20128, 36827, 114, 63, 38, 4, 54, 87, 33, 108, 108, 68], [106, 97, 124, 75, 70, 93], [20053, 65379, 107], [120, 123, 78, 65, 22, 244, 249, 160, 151, 155, 131, 247, 186, 228, 203, 218, 217, 42, 47, 115, 76, 90, 86, 51, 107, 105, 29, 67, 75, 188, 182, 154, 149, 151, 234, 227, 233, 200, 197, 131, 40, 63, 50], [94, 87, 175, 166, 160, 133, 142, 148, 245, 236, 216, 211, 219, 251, 101, 96, 115, 94, 89, 52, 39, 83, 79, 95, 76, 182, 181, 163, 150, 171, 183, 175, 212, 223, 206, 195, 211, 41, 34, 104, 28, 24, 12], [166, 177, 132, 159, 233, 171, 163, 148, 215, 221, 49, 121, 52, 18, 17, 26, 109, 59, 99, 81, 5, 76, 169, 184, 175, 158, 199, 147, 247, 231, 231, 214, 192, 209, 127, 60, 21, 31, 11, 52, 122, 100, 86, 92], [34014, 26518], [], [48, 59, 48], [66, 88, 80, 35, 62, 53, 116], [117, 99, 80, 89, 86, 173, 188, 163, 223, 187, 176, 166, 171, 21579, 24105, 32658, 23734, 54, 23326, 27633], [115, 32564, 23434, 21684, 20201, 174], [163, 141, 155, 142], [26361, 28138, 21538, 21522], [234, 251, 238, 46, 101, 120, 89], [122, 41, 52, 64], [95, 27, 122, 96], [64, 78, 115, 115, 35269, 26445, 25453, 21284, 200, 201, 165, 195, 199, 168, 251, 202, 35, 113, 26028, 25907], [76, 182, 180, 173, 137], [224], [23421, 25897, 249, 136, 159, 152, 123], [229, 38629, 28129, 2, 106, 31446, 21407, 23961, 28295, 65297, 31553, 24450], [30254, 22946, 14, 55], [26462, 30598, 26749, 20312], [115, 116, 74, 84], [106, 156, 149, 135], [175, 134, 157, 148, 224, 180, 170, 159, 194, 47, 34, 37, 24, 5, 8, 106, 97, 103, 75, 26, 75, 191, 188, 180, 158, 132, 134, 235, 165, 229, 222, 135, 209, 99, 102], [26247, 28128, 201, 254, 142, 131, 25120, 20056, 21104, 27443, 26264, 40, 88], [155, 197, 206, 54, 116], [59, 121, 25], [13, 19, 115, 107, 115, 91, 70, 74], [78, 78, 80, 75, 189, 165], [35798, 27806, 36620, 20040, 39020, 32425, 65515, 38594, 21183], [28045, 22771, 167, 220], [26240, 28157, 21547, 21545, 145, 134, 32615, 23641, 27403, 26240, 32, 32], [37319, 25278, 20065, 25588, 21423, 65, 86], [52, 52, 18, 5, 18], [27, 23, 124], [108, 85, 93, 84, 171, 186, 238, 200, 197, 223, 179, 184], [73, 180, 169], [27444, 24274], [37349, 25240, 20159, 25366, 21325, 159, 112, 26469, 36782, 22191, 25884, 25461], [253, 237, 22, 12, 35232, 26606, 25552, 21379, 37, 42, 32571, 23597, 27495, 26324, 148, 140], [0, 34, 30, 5, 11, 68, 97, 119, 92, 75, 250, 154, 155, 219, 23025, 30149, 217, 199, 203, 131, 148, 25309, 20051, 21093, 27404, 26253, 35, 37], [20136, 30000, 20121, 34, 120, 64, 78, 177, 166, 235, 223, 38567, 32326], [107, 72, 91, 78, 177], [251, 25286, 21074], [222], [37350, 29275, 38728, 20198], [251, 145, 104], [58, 14, 23, 65, 35], [90, 63, 21508, 31470, 20217, 36863, 22264, 21117, 23310, 30259, 37900, 65509, 32734, 23682, 35181, 23363, 20051, 29865], [37, 27645, 24073, 26809, 20380, 23378, 20161, 214], [167, 172, 238, 133, 142, 133, 229, 249, 168, 201, 199, 215], [27790, 27866, 20190, 25397, 21356, 128, 145, 35675, 27673, 118], [239, 242, 203, 212, 204, 54, 62, 56, 1], [197, 220, 126, 35, 48, 3, 6, 121, 60, 126, 94, 71, 88, 189, 164, 182, 214, 198, 205, 167, 187, 176], [15, 22, 14, 10, 114, 121, 97, 16, 31, 15, 236, 235, 238, 177, 129, 137, 231, 241, 191, 147, 239, 203, 52, 61, 21, 24, 8, 59, 39, 62, 17, 23, 99, 169, 164, 175, 155, 162, 133, 253, 193, 232, 200, 132, 147, 110, 127, 105, 65, 95], [71, 27615, 24111, 34913, 20854, 35801, 27751, 23009, 36330, 192, 209], [27983, 22581, 105, 158, 238, 227, 20211, 26074, 25569, 38764, 36258], [191, 169, 174, 159, 156, 151, 250, 237, 165, 225, 254, 96, 113, 32630, 23658, 27450, 26271, 81, 83], [144, 129, 249, 244, 176, 141, 214, 202, 42], [195, 227, 209, 196, 200, 5, 38, 54, 31, 10, 69, 91, 88, 26, 22838, 29956, 154, 134, 132, 194, 215, 35605, 27867, 36691, 37020], [199, 57, 38, 62], [20176, 35788, 58, 55, 39, 40, 32573, 23587, 27493, 26326, 154, 138], [112, 104, 97, 90, 69, 89, 189, 165], [87, 94, 85, 172, 184, 252, 210, 199], [189, 186, 137, 152, 143, 180, 228, 232, 203, 216, 206, 47, 49, 110, 11, 7, 12], [143, 144, 238, 224], [226, 253, 157, 194, 47, 34, 37, 24], [145, 110, 96, 112, 78, 1, 12, 122, 103, 103, 94], [41, 18, 29, 17, 117, 125], [27748, 27680, 26125, 26041, 19982, 25477, 21308], [8, 9, 21737, 24135, 20163, 26346, 208, 165, 201, 222, 194, 65459, 254, 249, 12, 7, 98], [237, 226], [26562, 36659, 22092, 26105, 25578], [173, 32642, 23718, 130, 42, 36, 34, 26, 16, 63, 126, 65286, 26081, 27881, 35272, 23520], [151, 111, 112, 44], [73, 70, 95, 40, 38, 105, 84, 82, 79, 191, 182], [27745, 27711, 20029, 25496, 21451, 29, 242, 21097, 23298, 26768, 206], [96, 28, 227], [155, 241, 202], [37272, 25227, 20138, 25385, 21336], [193, 239, 227, 140, 23, 46, 63, 93, 25992, 25903, 25092, 35820, 27464, 26305, 26062, 27457, 38691, 36327], [133, 19, 32, 21, 26, 5, 126, 44, 45], [88, 4, 21, 126, 102, 104, 72, 82, 27], [33838, 26374, 115, 2], [124, 70, 178, 185, 175, 168, 133, 147, 240, 239, 166, 246, 255, 135, 22869, 30049, 5, 35, 39], [152, 137, 176, 152, 215, 170, 175, 20151, 26014, 25517, 38824, 36222, 109], [27807, 27821, 20143, 25382, 21341, 143, 128, 21650, 24286, 20044, 26195, 75, 44, 78, 71, 73, 65338, 97, 112, 135, 158, 229], [239, 198, 221, 212, 32, 116, 106, 95, 14, 106, 97, 34, 88, 24, 67, 190, 249, 175, 144, 147, 150, 176, 246, 238, 144, 231, 232, 27, 30, 11, 79, 70, 87, 61, 122, 112, 65, 79, 81, 181, 168, 131, 222, 128, 242, 229, 249, 221, 217, 143, 44, 38, 47, 81, 3, 82, 49, 62], [3, 32518, 26193, 20200, 38791, 20019, 67, 53, 21518, 31440, 25946, 27, 252], [91, 4, 2, 100, 108, 104, 14], [41, 123, 83, 82, 91, 228], [37212, 25143, 20198, 25453, 21284, 200, 201, 21545, 24071, 20099, 26282, 144, 229, 9, 30, 2, 65395, 62, 57, 76, 71, 34], [25900, 21268, 30174, 25664, 26022, 37993, 25383], [128, 236, 251, 234, 212, 203, 198, 38, 32, 43, 29, 65, 15, 99, 96, 84, 29, 12, 175, 179, 181, 140, 216, 146, 245, 245, 234, 208, 153, 128, 117, 101, 107], [33927, 26553, 218, 105, 225, 35736, 21588, 20779, 24311], [40, 51], [43, 21607, 24172, 35814, 27726, 102], [126, 119], [67, 68, 179], [181, 204], [151, 230, 252], [226, 213, 193, 3, 106, 100], [27422, 26299, 20047, 36622, 65, 3, 124, 110, 89], [20198, 35794, 21683, 21633, 57, 30, 32527, 23601, 27539, 26168, 136, 184], [40, 42, 12, 9], [103, 151, 152, 154, 35098, 26468, 25414, 21373, 175, 160, 21618, 24126, 26781, 24403, 24393, 24190, 85, 32, 51, 70, 89, 36], [230, 180, 172, 221, 178], [250, 230, 253, 212, 222, 193, 56, 32, 42, 17, 27, 79, 112, 105, 117, 89, 95, 11, 174, 188, 181, 151, 136, 137], [231], [56, 3, 40], [49, 48, 77, 38904, 20054, 96, 8, 21545, 31293, 26041, 254, 211], [105, 86, 80, 79], [20145, 35695, 155, 144, 212, 28060, 22756, 180], [25221, 26617, 21729, 31349, 22486, 22973, 36254, 65470, 20956], [21556, 21504, 23320, 25862, 220, 147, 114, 127], [23873, 37347, 32715], [107], [37150, 25205, 20008, 25515, 21478, 10, 15, 32736, 23744, 27520, 26121, 191, 169], [107, 82, 65, 77, 32655, 26310, 20049, 197, 202], [79, 166, 189, 180, 128, 212, 202, 191, 238, 202, 216, 130, 45, 61, 40, 1, 4, 76, 122, 122, 44, 72, 7, 15, 178, 191, 178, 149, 136, 201, 233, 237, 233, 209, 204, 202, 39, 97, 34, 21, 27, 111, 99, 96], [199, 153, 135, 237, 192, 250, 206, 208, 157, 111, 123, 103, 14, 14, 21, 114, 125, 117, 81, 76, 112, 170, 190, 160, 205, 170, 188, 226, 227, 213, 209, 228, 60, 106], [213, 237, 235, 222, 198, 243, 60, 60, 41, 20, 79, 81, 70, 44, 19968, 119, 125, 145, 237, 226, 25881, 25988, 25485], [137, 196, 60, 106], [41, 39, 20, 5, 18, 97, 96, 103, 19, 127, 116, 234, 239], [74, 111, 111, 125, 93, 10, 65, 182, 186, 181, 155, 135, 148, 192, 255, 243, 208, 244, 209, 52, 60, 47, 45, 26, 13, 116, 96, 35, 66, 70, 190, 236], [80, 12, 25], [183, 188, 188, 207], [209, 135, 145, 175], [248, 251, 206, 193, 223, 97, 121, 98, 9, 3, 76, 113, 117, 106, 74, 84, 78, 184, 189, 239, 146, 142, 146, 178, 254, 182, 157], [198, 208, 62, 62, 40, 29, 7], [4, 10, 63, 55, 35321, 26497, 25513, 21464, 12, 13, 26610, 36611, 22044, 25684, 26058, 37917, 25403], [37140, 25103, 20014, 25509, 21468, 16, 1, 20177, 26084, 25543, 38670, 36288, 199], [36, 38848, 36102, 31, 240], [65493, 26093, 30187, 33987, 26621], [155, 130, 145, 253, 32735, 26262, 20001], [65438], [27529, 136], [37178, 25193, 27958, 23280, 20298, 46, 35, 25152, 20024, 21008, 27539, 26168, 136, 184], [11, 110], [65331, 19981, 23, 248, 134, 143, 186, 130, 209, 190, 186, 160, 22968, 144, 129, 33889, 26435, 48, 79, 71, 17, 33, 65280], [245], [170, 32767, 23491, 185, 38621, 28153, 234, 130, 32586, 23308, 99], [184, 177, 133, 155, 150, 54, 37, 33, 30, 8, 7], [244, 37165, 25152, 38847, 20011, 43, 77, 21526, 31480, 25970, 3, 20], [33917, 26487, 28, 83, 171, 20835, 26217, 22733, 38501, 32384], [52, 32, 62], [33673, 21475, 26175, 28072, 26567, 21088, 22164, 19983, 29354, 22956, 36269, 65419, 35653, 26729, 26433, 32514, 32402, 21579, 37309, 35770], [163, 162, 164, 137, 176, 239, 227, 224], [157, 136, 235, 251, 32721, 26284, 20027, 155, 124, 26465, 30627, 38244, 35719], [212, 164], [193, 54, 48, 38, 67], [47, 6, 29, 20, 96, 52, 42, 31, 65, 183, 190, 174, 146, 216, 134, 237, 224, 237, 151, 215, 205, 113, 56, 47, 29, 3, 79, 111], [115, 112], [117, 121], [189, 168, 129, 202], [170, 164, 222, 204, 194, 244, 238, 236, 26, 4, 14, 60, 34, 84, 94, 92, 106, 100, 126, 140, 130, 148, 174, 172, 186, 196, 244, 226, 220, 206, 196, 58, 44, 46, 20, 2, 12, 126, 100, 106, 92, 94, 84, 162, 188, 142, 132, 154, 236, 238, 244, 194, 135, 147, 107, 103, 119, 75, 67, 87, 39, 51, 42, 19], [196, 222, 218, 193, 55, 0, 45, 11, 24, 7, 62, 94, 87, 31, 22829, 29961, 157, 155, 143, 199, 200, 20202, 26045, 25480, 38775, 36251], [26790, 28249, 39571, 28227, 82, 37, 55, 33, 86, 55, 1, 30, 122, 225, 249, 165, 162, 152, 254, 228, 226], [45, 24, 2, 127, 121, 122, 75], [50], [68, 87, 133, 178, 163, 148, 157, 132, 253], [223], [157, 151, 243], [239, 198, 152, 207, 49, 38, 40, 18, 14, 75], [155, 34, 59, 36, 28, 6, 110, 104, 49], [15, 71], [122, 125, 112, 67, 20, 10, 255, 254, 202, 194, 194, 172, 175, 163, 137, 143, 150, 119, 109, 116, 81, 20, 16, 118, 37, 108, 73, 88, 79, 190, 231, 178, 128, 133, 219, 224, 225, 240, 194, 204, 63, 108, 39, 28, 80, 30, 119, 121, 101, 112, 80, 30, 165, 188, 164, 130, 204, 144, 233, 234, 234, 212, 220, 222, 111, 50, 53, 6, 15, 9, 121, 123, 67, 76, 10, 176, 179, 180, 197, 186, 173, 213, 213, 205, 147, 247, 225, 22, 0, 8], [127, 118, 141, 132, 227], [147, 21613, 21607, 38682, 20148, 206, 174, 21643, 31327, 26079, 96, 113], [27792, 27820, 20140, 25383, 21338, 142, 131, 32612, 23620, 27404, 26253, 35, 37], [214, 242, 251, 243], [37164, 25159, 27916, 23274, 20260], [20, 31, 18, 109, 50, 40, 29, 68, 75, 191, 175, 171, 222, 136, 239, 254, 245, 206, 211, 159, 104, 102, 114, 87, 23, 13, 49, 100, 105, 76, 66, 84, 181, 249, 232, 141, 128, 151], [33836, 26372, 77, 5], [26058, 27892, 33643, 21277, 27530, 26127, 161, 163], [161, 143, 156, 142, 254, 228], [27805, 27819, 20145, 25380, 21343, 145, 134], [35664, 21660], [63, 37, 48, 19, 3, 2, 125, 127, 111, 82, 70, 8, 184, 186, 171, 157], [37124, 25215, 20062, 25525, 21484, 0, 17, 26374, 36623, 22024, 25696, 26054, 37897, 25415], [121, 108, 82, 84, 78], [110, 97, 135], [175, 144, 147, 150], [150, 225], [158, 195, 205, 55, 49, 5, 18, 20, 7, 34], [27680, 27772, 20092, 25559, 21386, 94, 51, 26733, 20296, 29318, 24622, 24536, 24297, 65476, 158, 152, 142, 234, 238, 242, 205, 209, 199, 99], [30, 25, 108, 103, 113, 3, 27, 12, 189, 251, 183, 136, 157, 150, 249, 233, 168, 201, 199, 215, 125, 36, 49, 0, 7, 6, 63, 122, 72, 93], [67, 99, 81, 68, 72, 133, 166, 182, 159, 138, 197, 219, 216, 154, 22966, 30084, 26, 6, 4, 66, 87, 37398, 26458, 22821, 36134], [93, 182, 251, 160, 141, 128, 131, 237, 164, 236, 208, 152], [140, 179, 167, 167, 211, 165, 197, 243, 224, 238, 26], [233, 229, 237, 213, 210, 204, 42, 51], [214, 193, 212, 50, 32538, 26197, 20204, 82, 71, 37478, 26442, 22837, 36118], [26490, 30634, 38793, 28385, 86, 59], [46, 13, 120, 87, 33, 26390, 35821, 21005, 21623, 21597, 38708, 36314, 36102, 24416, 65439, 20307, 30172, 25365, 21324, 21445, 38063], [102, 108, 66, 74, 169], [120, 148, 154, 143, 167, 38681, 20145, 193, 171, 21640, 31314, 26072, 157, 114], [228, 31009], [169, 164, 179, 142, 133, 144, 111, 122], [223, 220, 215, 58, 45, 16, 2, 3], [34, 44, 29, 17, 5, 119, 123, 101, 91], [27428, 26261, 19993, 36724, 43, 68, 79, 83, 143, 252, 158], [83], [9, 177, 176, 232, 147, 153, 141, 188], [221], [229, 242, 183, 147, 210, 195, 54, 48, 54, 93, 26, 10, 96], [130, 158, 107, 61], [121, 115, 76, 0, 11, 109, 59], [85, 58, 32843, 21508, 25502, 21461, 36857, 22022, 227, 242, 202], [123, 86, 78, 92], [24], [142, 153, 129, 230, 223, 243, 208], [254, 233], [27849, 27799, 20069, 25584, 21411, 69, 74, 26443, 36808, 22229, 25771, 25859, 38102, 25474], [26467, 36752, 22189, 25795, 25947, 22304, 22351, 65330, 82, 67, 191, 179, 240], [37141, 25096, 38887, 20051], [30330, 23006, 98, 99, 233, 238, 25275, 20221, 21215, 27606, 26211, 197, 255], [234, 231, 242, 201, 159, 133, 242, 244, 227], [183, 167, 168, 202, 35178, 26388, 25366, 21325], [167, 191, 128, 220, 207, 41, 103], [230, 201, 39, 33, 43, 30, 8, 75, 38, 32, 53, 16, 7, 150, 184, 162, 142, 142, 214, 184, 214, 236, 221, 198, 204, 55, 49, 96, 78, 89, 90, 60, 93, 52, 15, 29, 19, 147, 233, 134, 134, 135, 137, 244, 160, 238, 225, 157, 26, 120, 127, 74, 71, 84, 43, 32, 45, 14, 4, 20, 246, 234, 128, 140, 155, 138, 248, 223, 226, 208, 226, 205, 39, 97, 112, 67, 88, 52, 34, 58, 27, 30, 102, 144, 131, 143, 181, 216, 195, 242, 252, 235, 218, 138, 230, 57, 40, 45, 18, 65, 71, 81, 97, 118, 92, 67, 64, 255, 254, 200, 199, 194, 171, 184, 189, 150, 135, 130, 20, 59, 33, 23, 25, 5, 63, 89, 96, 90, 74, 84, 180, 231, 242, 193, 222, 202, 160, 184], [97, 69], [9, 104, 127, 118, 78, 18, 8, 253, 164, 177, 128, 135, 134, 227, 234, 200, 199, 201, 41, 120, 37, 25, 30, 22, 120, 122, 100, 73, 27, 67, 188, 229, 183, 205, 196, 139, 232, 251, 238, 209, 134, 214, 54, 61, 42, 28, 25, 127, 60, 121, 73, 90], [97, 37190, 29435, 38696, 20102, 144, 216, 21753, 31245, 26089, 174, 163], [151, 175, 173, 144, 132, 177, 242, 250, 235, 214, 137, 239, 4, 110, 20094, 49, 63, 83], [171, 22599, 28422, 32971, 21636, 38728, 28198, 141, 46, 101, 108, 77, 90, 83, 67, 53, 24050, 21151, 36695, 23469, 25292], [196, 205, 252, 220, 147, 102, 107, 32636, 23660, 27428, 26261, 91, 77], [129], [99, 27487, 90], [53, 94, 77, 115, 2, 21, 250, 21532, 24152, 20214, 26329, 205, 210, 196, 205, 247, 65468, 235, 10, 1, 16, 95], [113, 81, 79, 178, 186, 151, 144, 152, 141, 248, 171, 205, 234, 136, 20124, 19, 25, 13, 73, 78, 25115, 19997, 21055, 27510, 26307, 101, 159], [35639, 26171, 19969, 36647, 22064, 35632, 21692, 29384, 27407], [205, 194, 20116, 26043, 25474, 38733, 36253, 128], [65408, 20156, 136, 137, 26282, 26068, 30394, 38075, 95, 21199, 23516, 26738, 36867, 20251, 69, 93, 185, 179, 167, 166, 149, 195, 177, 181, 20067, 21320, 138, 208, 47, 12362, 53, 25, 65377], [240, 120, 23626, 35735, 21623, 31387, 89, 62], [7, 19, 12, 21, 125, 96, 96], [122, 98, 96, 87, 68, 125, 169, 184, 182, 141], [93, 69, 66, 175, 167, 174, 150], [157, 165, 149, 131, 149], [167, 142, 230, 226, 234, 209, 201, 136, 103, 103, 116, 83, 70, 41, 121, 97, 79, 73, 23, 251, 151, 163, 156, 133, 141, 240, 240, 163, 143, 134, 137, 127, 11, 49, 12, 7, 3, 74, 109, 101, 121, 64, 80, 252, 251, 246, 199, 193, 169, 167, 172, 147, 253, 229, 12, 26, 14, 85, 84, 15, 119, 126, 101, 31, 109, 68, 191, 160, 169, 212, 200, 164, 250, 251, 235, 222, 203, 138, 97, 125, 74, 95, 92, 53, 38, 35, 8, 23, 111, 182, 182, 170, 146, 144, 192, 204, 235, 231, 221, 217, 207, 114, 125, 116, 69, 71, 87, 37], [222, 235, 38722, 20220], [26506, 37138, 32548], [15, 63, 32, 66, 38882, 20060], [32591, 26118, 20113, 38860, 20090], [72], [156, 166, 146, 153, 143, 200, 229, 243, 208, 207, 134, 22, 31, 103, 22901, 30017, 37, 67, 71, 63, 16], [147, 140, 190, 205, 203, 156, 213, 50, 106, 61, 70, 70, 67, 33], [231, 193, 220, 202, 57, 61], [28112, 22608, 2, 3, 73, 78, 25989, 25952, 25441], [16, 3, 22, 105, 46, 44, 17, 4, 23, 234, 228, 243, 203, 197, 215, 171, 190, 169, 128, 154, 146, 105, 118, 124, 66, 87, 53, 122, 123, 72, 66, 95, 189, 182, 175, 198, 157, 135, 163], [28010, 22538, 76, 117, 19, 4, 25261, 20163, 21237, 27580, 26141, 211, 213], [22, 22812, 36349, 237, 226], [131, 163, 145, 132, 136, 197, 230, 246, 223, 202, 133, 27, 24, 90, 22902, 30020, 90, 70, 68, 2, 23, 26376, 30524, 38349, 35628], [27793, 27823, 20141, 25384, 21339, 141, 130, 20052, 25979, 25410, 38797, 36189, 64], [33980, 26548, 221, 149, 234, 20768, 26152, 22658, 38436, 32451], [26181, 27942, 20087, 22436, 21627, 35738, 27738, 22822, 36135], [23, 30, 21, 108, 49, 41, 18, 25, 23, 228, 231, 241, 198, 192, 213, 190, 190, 138, 131, 131, 57, 55, 36, 21, 2, 17, 112, 119, 44, 79, 68, 72, 176, 190, 180, 142, 135, 200, 237, 224, 247], [47, 98, 83, 85, 17], [64, 78, 171, 184, 180, 143, 159, 131, 249, 165, 243, 221, 194, 193, 61], [149, 168, 151, 178, 186, 196, 222, 247, 150, 37216, 20929, 22886, 36199, 65397, 36768, 22205, 21377, 23006, 38142, 25498], [197, 237, 225, 242, 218, 203, 204, 97, 122], [232, 220, 221, 214, 60, 42, 9, 2], [27413, 26278, 20040, 36611, 90, 6, 115, 107, 98, 99, 25, 18, 191, 161, 179]];
-var و٠ = [195, 176, 119, 69, 116, 117, 162, 118, 195, 50, 116, 119, 75, 188, 117, 116, 195, 69, 113, 80, 195, 201, 113, 112, 113, 69, 114, 126, 201, 114, 116, 114, 222, 114, 113, 114, 69, 113, 138, 56, 114, 114, 113, 103, 117, 117, 114, 69, 113, 47, 103, 117, 117, 113, 215, 118, 118, 117, 1, 116, 66, 125, 190, 118],
-  ص٨ج = [122, 15, 100, 122, 84, 96, 122, 151, 98, 101, 104, 98, 96, 33, 242, 101, 98, 122, 151, 97, 100, 192, 97, 98, 97, 151, 103, 64, 122, 229, 97, 97, 103, 151, 103, 110, 192, 97, 97, 103, 151, 103, 192, 172, 97, 97, 103, 151, 103, 154, 122, 253, 97, 97, 103, 122, 172, 101, 101, 97, 235, 100, 101, 106, 98, 122, 97, 111, 240, 100],
-  غو٦ظ = [92, 1, 114, 202, 189, 84, 92, 100, 33, 159, 240, 146, 251, 153, 103, 9, 61, 245, 156, 150, 90, 105, 12, 211, 21, 154, 128, 224, 108, 49, 209, 22, 135, 169, 84, 111, 52, 222, 19, 132, 252, 100, 222, 55, 220, 230, 107, 172, 136, 204, 58, 223, 227, 69, 175, 114, 24, 94, 198, 230, 131, 83, 32, 20, 9, 204, 238],
-  ز٥ت;
-function محركالتشغيلالثالث(أتز, اصه, وخ) {
-  var آسحظ = [6, 7, 2, 3, 4, 5, 1, 0],
-    ل٣ظ = [0, 0, 0, 0, 0, 0, 0, 0],
-    عذظث = 0,
-    اصنب;
-  function غظ(p) {
-    return ((p + 1) * 37 + 11 ^ 87) & 255;
-  }
-  ل٣ظ[آسحظ[4]] = اصه;
-  for (;;) {
-    اصنب = وخ[عذظث] ^ غظ(عذظث);
-    عذظث++;
-    switch (اصنب) {
-      case 95:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = أتز.length;
-        عذظث++;
-        break;
-      case 223:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = أتز[ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]]];
-        عذظث += 2;
-        break;
-      case 77:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = أتز[ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]]][ل٣ظ[آسحظ[وخ[عذظث + 2] ^ غظ(عذظث + 2)]]];
-        عذظث += 3;
-        break;
-      case 234:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = وخ[عذظث + 1] ^ غظ(عذظث + 1);
-        عذظث += 2;
-        break;
-      case 59:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = [];
-        عذظث++;
-        break;
-      case 124:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = '';
-        عذظث++;
-        break;
-      case 160:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]] * ل٣ظ[آسحظ[وخ[عذظث + 2] ^ غظ(عذظث + 2)]];
-        عذظث += 3;
-        break;
-      case 25:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]] + ل٣ظ[آسحظ[وخ[عذظث + 2] ^ غظ(عذظث + 2)]];
-        عذظث += 3;
-        break;
-      case 222:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]] & ل٣ظ[آسحظ[وخ[عذظث + 2] ^ غظ(عذظث + 2)]];
-        عذظث += 3;
-        break;
-      case 203:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]] ^ ل٣ظ[آسحظ[وخ[عذظث + 2] ^ غظ(عذظث + 2)]];
-        عذظث += 3;
-        break;
-      case 117:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] = ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]] + String.fromCharCode(ل٣ظ[آسحظ[وخ[عذظث + 2] ^ غظ(عذظث + 2)]]);
-        عذظث += 3;
-        break;
-      case 181:
-        if (ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]] >= ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]]) عذظث = وخ[عذظث + 2] ^ غظ(عذظث + 2);else عذظث += 3;
-        break;
-      case 81:
-        عذظث = وخ[عذظث + 0] ^ غظ(عذظث + 0);
-        break;
-      case 8:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]]++;
-        عذظث++;
-        break;
-      case 100:
-        ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]].push(ل٣ظ[آسحظ[وخ[عذظث + 1] ^ غظ(عذظث + 1)]]);
-        عذظث += 2;
-        break;
-      case 14:
-        return ل٣ظ[آسحظ[وخ[عذظث + 0] ^ غظ(عذظث + 0)]];
-        break;
-      case 46:
-        ;
-        break;
+      } catch (_FSr) {
+        if (_wW$.length) {
+          var _uUO = _wW$.pop();
+          _vwg = _uUO[1];
+          _k$4[_vwg++] = _FSr;
+          _qBz = _uUO[0];
+        } else throw _FSr;
+      }
     }
   }
-}
-function محركالتشغيلالثاني(ت١إ, خذظ, خ٦) {
-  var م٦ = [0, 6, 1, 3, 5, 2, 7, 4],
-    وشمق = [0, 0, 0, 0, 0, 0, 0, 0],
-    خ١آ٥ = 0,
-    ص٤خآ;
-  function أذظ(p) {
-    return ((p + 1) * 37 + 11 ^ 54) & 255;
-  }
-  وشمق[م٦[6]] = خذظ;
-  for (;;) {
-    ص٤خآ = خ٦[خ١آ٥] ^ أذظ(خ١آ٥);
-    خ١آ٥++;
-    switch (ص٤خآ) {
-      case 49:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = ت١إ.length;
-        خ١آ٥++;
-        break;
-      case 151:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = ت١إ[وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]]];
-        خ١آ٥ += 2;
-        break;
-      case 193:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = ت١إ[وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]]][وشمق[م٦[خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2)]]];
-        خ١آ٥ += 3;
-        break;
-      case 242:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1);
-        خ١آ٥ += 2;
-        break;
-      case 106:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = [];
-        خ١آ٥++;
-        break;
-      case 103:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = '';
-        خ١آ٥++;
-        break;
-      case 128:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]] * وشمق[م٦[خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2)]];
-        خ١آ٥ += 3;
-        break;
-      case 165:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]] + وشمق[م٦[خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2)]];
-        خ١آ٥ += 3;
-        break;
-      case 152:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]] & وشمق[م٦[خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2)]];
-        خ١آ٥ += 3;
-        break;
-      case 201:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]] ^ وشمق[م٦[خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2)]];
-        خ١آ٥ += 3;
-        break;
-      case 57:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] = وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]] + String.fromCharCode(وشمق[م٦[خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2)]]);
-        خ١آ٥ += 3;
-        break;
-      case 13:
-        if (وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]] >= وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]]) خ١آ٥ = خ٦[خ١آ٥ + 2] ^ أذظ(خ١آ٥ + 2);else خ١آ٥ += 3;
-        break;
-      case 4:
-        خ١آ٥ = خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0);
-        break;
-      case 15:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]]++;
-        خ١آ٥++;
-        break;
-      case 142:
-        وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]].push(وشمق[م٦[خ٦[خ١آ٥ + 1] ^ أذظ(خ١آ٥ + 1)]]);
-        خ١آ٥ += 2;
-        break;
-      case 149:
-        return وشمق[م٦[خ٦[خ١آ٥ + 0] ^ أذظ(خ١آ٥ + 0)]];
-        break;
-      case 31:
-        ;
-        break;
+  function _wKb(i) {
+    var e = _z_c[i];
+    if (typeof e !== "object") return e;
+    var g = i & 31;
+    if (_d_E[g] === i) return _k4p[g];
+    var off = e[0],
+      ln = e[1],
+      st = e[2],
+      tmp = new Uint8Array(ln),
+      s = (__ZZ ^ st ^ _M7L(i + 1 | 0, 2654435761)) >>> 0;
+    for (var q = 0; q < ln; q++) {
+      s = s + 1831565813 >>> 0;
+      var t = _M7L(s ^ s >>> 15, 1 | s);
+      t = t + _M7L(t ^ t >>> 7, 61 | t) ^ t;
+      tmp[q] = _afp[off + q] ^ (t ^ t >>> 14) >>> 0 & 255;
     }
+    var r = _XNX(tmp, 0, ln);
+    _d_E[g] = i;
+    _k4p[g] = r;
+    return r;
   }
-}
-function محركالتشغيلالأول(مهشظ, غصغ, بسك) {
-  var بظأ = [2, 4, 3, 5, 0, 6, 1, 7],
-    ظظه = [0, 0, 0, 0, 0, 0, 0, 0],
-    ذض = 0,
-    حذض;
-  function ه٧(p) {
-    return ((p + 1) * 37 + 11 ^ 208) & 255;
+  var _d_E = new Int32Array(32),
+    _k4p = new Array(32);
+  for (var _gR$ = 0; _gR$ < 32; _gR$++) _d_E[_gR$] = -1;
+  var __ZZ = _eaP(_Y7U.toString() + _$X3.toString() + _drg.toString() + _wKb.toString()),
+    _afp = _drg(_jwZ);
+  for (var _ex6 = 0, _rsr = (_YI0 ^ __ZZ) >>> 0; _ex6 < _afp.length; _ex6++) {
+    _rsr = _rsr + 1831565813 >>> 0;
+    var _pjY = _M7L(_rsr ^ _rsr >>> 15, 1 | _rsr);
+    _pjY = _pjY + _M7L(_pjY ^ _pjY >>> 7, 61 | _pjY) ^ _pjY;
+    _afp[_ex6] ^= (_pjY ^ _pjY >>> 14) >>> 0 & 255;
   }
-  ظظه[بظأ[5]] = غصغ;
-  for (;;) {
-    حذض = بسك[ذض] ^ ه٧(ذض);
-    ذض++;
-    switch (حذض) {
-      case 197:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = مهشظ.length;
-        ذض++;
-        break;
-      case 201:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = مهشظ[ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]]];
-        ذض += 2;
-        break;
-      case 108:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = مهشظ[ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]]][ظظه[بظأ[بسك[ذض + 2] ^ ه٧(ذض + 2)]]];
-        ذض += 3;
-        break;
-      case 48:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = بسك[ذض + 1] ^ ه٧(ذض + 1);
-        ذض += 2;
-        break;
-      case 190:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = [];
-        ذض++;
-        break;
-      case 215:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = '';
-        ذض++;
-        break;
-      case 188:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]] * ظظه[بظأ[بسك[ذض + 2] ^ ه٧(ذض + 2)]];
-        ذض += 3;
-        break;
-      case 171:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]] + ظظه[بظأ[بسك[ذض + 2] ^ ه٧(ذض + 2)]];
-        ذض += 3;
-        break;
-      case 77:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]] & ظظه[بظأ[بسك[ذض + 2] ^ ه٧(ذض + 2)]];
-        ذض += 3;
-        break;
-      case 18:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]] ^ ظظه[بظأ[بسك[ذض + 2] ^ ه٧(ذض + 2)]];
-        ذض += 3;
-        break;
-      case 162:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] = ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]] + String.fromCharCode(ظظه[بظأ[بسك[ذض + 2] ^ ه٧(ذض + 2)]]);
-        ذض += 3;
-        break;
-      case 71:
-        if (ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]] >= ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]]) ذض = بسك[ذض + 2] ^ ه٧(ذض + 2);else ذض += 3;
-        break;
-      case 55:
-        ذض = بسك[ذض + 0] ^ ه٧(ذض + 0);
-        break;
-      case 116:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]]++;
-        ذض++;
-        break;
-      case 99:
-        ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]].push(ظظه[بظأ[بسك[ذض + 1] ^ ه٧(ذض + 1)]]);
-        ذض += 2;
-        break;
-      case 203:
-        return ظظه[بظأ[بسك[ذض + 0] ^ ه٧(ذض + 0)]];
-        break;
-      case 182:
-        ;
-        break;
-    }
+  var _AX_ = 4,
+    _J7J = new DataView(_afp.buffer, _afp.byteOffset, _afp.byteLength);
+  function _paK() {
+    var v = _J7J.getUint32(_AX_, true);
+    _AX_ += 4;
+    return v;
   }
-}
-function محركالتشغيل(الفهرسالمطلوب) {
-  if (!ز٥ت) ز٥ت = محركالتشغيلالثاني(و٠, 0, محركالتشغيلالثالث(ص٨ج, 0, غو٦ظ));
-  var r = محركالتشغيلالأول(المصفوفةالمشفرة[الفهرسالمطلوب], الفهرسالمطلوب, ز٥ت);
-  return r;
-}
-const {
-  EVENT_NAMES: رر٧,
-  request: ق,
-  on: مه,
-  send: ثقو,
-  currentScriptInfo: شاوخ
-} = globalThis.lx;
-const غغ = شاوخ ? شاوخ.rawScript : typeof document !== محركالتشغيل(457) ? document.currentScript?.textContent || محركالتشغيل(262) : محركالتشغيل(262);
-const كذط = طغ٧غ => {
-  const تل٦ع = /^\/\*!(?:.|\n)+?\*\//.exec(طغ٧غ)?.[0];
-  if (!تل٦ع) return {};
-  const ثبذظ = {};
-  const غع = [{
-    key: محركالتشغيل(418),
-    regex: /\*\s*@tx_cookie\s+(.+)/
-  }, {
-    key: محركالتشغيل(244),
-    regex: /\*\s*@wy_cookie\s+(.+)/
-  }];
-  for (const {
-    key: ح,
-    regex: ف١فح
-  } of غع) {
-    const خ = ف١فح.exec(تل٦ع);
-    const كجق = خ?.[1]?.trim();
-    ثبذظ[ح] = !كجق || كجق === محركالتشغيل(267) ? محركالتشغيل(262) : كجق;
+  function _zp3() {
+    var v = _J7J.getUint16(_AX_, true);
+    _AX_ += 2;
+    return v;
   }
-  return ثبذظ;
-};
-const يد = كذط(غغ);
-const هت٣ = يد.tx_cookie;
-const ش٧ = يد.wy_cookie;
-const ز = !!هت٣;
-const سقشآ = !!ش٧;
-const اصو = 1200000;
-const ج = 500;
-const أ = 3;
-const غن = 1000;
-const إرص٩ = 1500;
-const ث٠ = false;
-const طت = (...قهاح) => {
-  if (ث٠) console.log(محركالتشغيل(236), ...قهاح);
-};
-const د = {
-  tx: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(493), محركالتشغيل(326)],
-  wy: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(326)],
-  kw: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(493), محركالتشغيل(326)],
-  kg: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(326)],
-  mg: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(326)],
-  qs: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(493), محركالتشغيل(326)],
-  sd: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(493), محركالتشغيل(326)],
-  joox: [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369), محركالتشغيل(316), محركالتشغيل(452), محركالتشغيل(291), محركالتشغيل(326)]
-};
-const ر٠ = Object.assign({}, د, {
-  wy: سقشآ ? د.wy : [محركالتشغيل(332), محركالتشغيل(463), محركالتشغيل(369)]
+  var _$2x = _paK();
+  if (_$2x > 65535) return;
+  var _z_c = new Array(_$2x);
+  for (_gR$ = 0; _gR$ < _$2x; _gR$++) {
+    if (_AX_ >= _afp.length) return;
+    var _YY8 = _afp[_AX_++];
+    if (_YY8 === 4) {
+      var xk = _paK(),
+        ev = _paK();
+      _z_c[_gR$] = ev ^ xk ^ __ZZ | 0;
+    } else if (_YY8 === 5) {
+      _z_c[_gR$] = _J7J.getFloat64(_AX_, true);
+      _AX_ += 8;
+    } else if (_YY8 === 6) {
+      var st = _paK(),
+        _aWC = _paK();
+      if (_aWC > _afp.length - _AX_) return;
+      _z_c[_gR$] = [_AX_, _aWC, st];
+      _AX_ += _aWC;
+    } else return;
+  }
+  var _Zu8 = _paK();
+  if (_Zu8 > 4096) return;
+  var _Sy4 = new Array(_Zu8),
+    _uzD = new Array(_Zu8);
+  for (var _vce = 0; _vce < _Zu8; _vce++) {
+    _Sy4[_vce] = [_zp3(), _zp3(), _paK(), _paK()];
+  }
+  var _T3Y = _paK();
+  if (_T3Y > _afp.length - _AX_) return;
+  var _JIk = _afp.subarray(_AX_, _AX_ + _T3Y);
+  _Y7U(0, _hOt, [{
+    cfg: _wyA,
+    g: _hOt,
+    bc: _JIk,
+    rtSrc: _Y7U.toString()
+  }], null);
+})(globalThis, {
+  dev: DEV_ENABLE,
+  upd: UPDATE_ENABLE,
+  url: API_URL,
+  key: API_KEY,
+  md5: SCRIPT_MD5,
+  qual: MUSIC_QUALITY,
+  ver: SCRIPT_VERSION
 });
-const س = Object.keys(ر٠);
-const كري = جأ => جأ && typeof جأ === محركالتشغيل(204) && (typeof Buffer !== محركالتشغيل(457) && typeof Buffer.isBuffer === محركالتشغيل(285) && Buffer.isBuffer(جأ) || typeof جأ.constructor === محركالتشغيل(285) && جأ.constructor.name === محركالتشغيل(286));
-const ش = ظ٠ق => {
-  if (ظ٠ق == null) return ظ٠ق;
-  const ع٦ = نق => {
-    if (typeof نق !== محركالتشغيل(232)) return نق;
-    const رغ = نق.trim();
-    if (رغ.startsWith(محركالتشغيل(501)) || رغ.startsWith(محركالتشغيل(366)) || رغ.startsWith(محركالتشغيل(302))) {
-      try {
-        return JSON.parse(رغ);
-      } catch (قهفط) {}
-    }
-    return نق;
-  };
-  if (typeof ظ٠ق === محركالتشغيل(232)) return ع٦(ظ٠ق);
-  if (كري(ظ٠ق)) {
-    try {
-      const ذف = globalThis.lx?.utils?.buffer?.bufToString ? globalThis.lx.utils.buffer.bufToString(ظ٠ق, محركالتشغيل(305)) : typeof Buffer !== محركالتشغيل(457) ? Buffer.from(ظ٠ق).toString(محركالتشغيل(305)) : String(ظ٠ق);
-      return ع٦(ذف);
-    } catch (كم) {
-      return ظ٠ق;
-    }
-  }
-  return ظ٠ق;
-};
-const صصثر = (ت٣, بع = {
-  method: محركالتشغيل(439)
-}) => new Promise((مخخأ, و٣ث) => {
-  const ض٥بق = بع.timeout || 15000;
-  let ظ٧ = false;
-  const زقص = setTimeout(() => {
-    if (ظ٧) return;
-    {
-      ظ٧ = true;
-      و٣ث(new Error(محركالتشغيل(203) + ض٥بق + محركالتشغيل(396)));
-    }
-  }, ض٥بق);
-  ق(ت٣, بع, (ك, ذشم) => {
-    if (ظ٧) return;
-    {
-      ظ٧ = true;
-      clearTimeout(زقص);
-    }
-    if (ك) return و٣ث(ك);
-    مخخأ({
-      body: ش(ذشم.body),
-      statusCode: ذشم.statusCode,
-      headers: ذشم.headers || {}
-    });
-  });
-});
-const جنز = هرص٦ => {
-  const وث = new Uint8Array(هرص٦.length);
-  for (let رم٩ = 0; رم٩ < هرص٦.length; رم٩++) وث[رم٩] = هرص٦[رم٩];
-  return وث;
-};
-const ع٣ = شج٩غ => {
-  const ا = [];
-  for (let هط = 0; هط < شج٩غ.length; هط++) {
-    let هظ٨ب = شج٩غ.charCodeAt(هط);
-    if (هظ٨ب >= 55296 && هظ٨ب <= 56319 && هط + 1 < شج٩غ.length) {
-      const د٧ص = شج٩غ.charCodeAt(هط + 1);
-      if (د٧ص >= 56320 && د٧ص <= 57343) {
-        هظ٨ب = 65536 + (هظ٨ب - 55296 << 10) + (د٧ص - 56320);
-        هط++;
-      }
-    }
-    if (!(هظ٨ب < 128)) {
-      if (!(هظ٨ب < 2048)) {
-        if (!(هظ٨ب < 65536)) {
-          ا.push(240 | هظ٨ب >> 18, 128 | هظ٨ب >> 12 & 63, 128 | هظ٨ب >> 6 & 63, 128 | هظ٨ب & 63);
-        } else {
-          ا.push(224 | هظ٨ب >> 12, 128 | هظ٨ب >> 6 & 63, 128 | هظ٨ب & 63);
-        }
-      } else {
-        ا.push(192 | هظ٨ب >> 6, 128 | هظ٨ب & 63);
-      }
-    } else {
-      ا.push(هظ٨ب);
-    }
-  }
-  return جنز(ا);
-};
-const ل = اا => {
-  const إ = محركالتشغيل(413);
-  let ا٤غ = محركالتشغيل(262);
-  for (let خ٣ه = 0; خ٣ه < اا.length; خ٣ه += 3) {
-    const رع = اا[خ٣ه];
-    const أ٨ = خ٣ه + 1 < اا.length ? اا[خ٣ه + 1] : 0;
-    const آنثم = خ٣ه + 2 < اا.length ? اا[خ٣ه + 2] : 0;
-    {
-      ا٤غ += إ[رع >> 2];
-      ا٤غ += إ[(رع & 3) << 4 | أ٨ >> 4];
-      ا٤غ += خ٣ه + 1 < اا.length ? إ[(أ٨ & 15) << 2 | آنثم >> 6] : محركالتشغيل(467);
-      ا٤غ += خ٣ه + 2 < اا.length ? إ[آنثم & 63] : محركالتشغيل(467);
-    }
-  }
-  return ا٤غ;
-};
-const لحت = رك => {
-  const ش٣ر = محركالتشغيل(413);
-  const حعن = {};
-  for (let خط = 0; خط < ش٣ر.length; خط++) حعن[ش٣ر[خط]] = خط;
-  رك = رك.replace(/=+$/, محركالتشغيل(262));
-  const تز = [];
-  let ج٥٠٨ = 0,
-    خل = 0;
-  for (let ظ٦ر٧ = 0; ظ٦ر٧ < رك.length; ظ٦ر٧++) {
-    {
-      ج٥٠٨ = ج٥٠٨ << 6 | حعن[رك[ظ٦ر٧]];
-      خل += 6;
-    }
-    if (خل >= 8) {
-      خل -= 8;
-      تز.push(ج٥٠٨ >> خل & 255);
-    }
-  }
-  return جنز(تز);
-};
-const ك٠٢ = نأعت => {
-  const ض٣ = new Uint8Array(نأعت.length / 2);
-  for (let ذ٤ = 0; ذ٤ < ض٣.length; ذ٤++) ض٣[ذ٤] = parseInt(نأعت.substr(ذ٤ * 2, 2), 16);
-  return ض٣;
-};
-const مب = حعق => {
-  const ض٥ = [1116352408, 1899447441, 3049323471, 3921009573, 961987163, 1508970993, 2453635748, 2870763221, 3624381080, 310598401, 607225278, 1426881987, 1925078388, 2162078206, 2614888103, 3248222580, 3835390401, 4022224774, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, 2554220882, 2821834349, 2952996808, 3210313671, 3336571891, 3584528711, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, 2177026350, 2456956037, 2730485921, 2820302411, 3259730800, 3345764771, 3516065817, 3600352804, 4094571909, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, 2227730452, 2361852424, 2428436474, 2756734187, 3204031479, 3329325298];
-  const نكأ = حعق.length;
-  const رذن = نكأ * 8;
-  const ط = new Uint8Array((نكأ + 8 >> 6 << 6) + 64);
-  {
-    ط.set(حعق);
-    ط[نكأ] = 128;
-  }
-  const قن٢ = new DataView(ط.buffer);
-  {
-    قن٢.setUint32(ط.length - 4, رذن >>> 0, false);
-    قن٢.setUint32(ط.length - 8, Math.floor(رذن / 4294967296), false);
-  }
-  let ات = 1779033703,
-    ثحه = 3144134277,
-    ذضق = 1013904242,
-    ثج = 2773480762;
-  let ي٣ = 1359893119,
-    غإإ = 2600822924,
-    سظو = 528734635,
-    هل٩ = 1541459225;
-  const هش٠ = new Array(64);
-  const ول٤ث = (عتسث, ظدسد) => عتسث >>> ظدسد | عتسث << 32 - ظدسد;
-  for (let آجس = 0; آجس < ط.length; آجس += 64) {
-    for (let ع٨٥ق = 0; ع٨٥ق < 16; ع٨٥ق++) هش٠[ع٨٥ق] = قن٢.getUint32(آجس + ع٨٥ق * 4, false);
-    for (let غتسه = 16; غتسه < 64; غتسه++) {
-      const إ٤حإ = ول٤ث(هش٠[غتسه - 15], 7) ^ ول٤ث(هش٠[غتسه - 15], 18) ^ هش٠[غتسه - 15] >>> 3;
-      const قي = ول٤ث(هش٠[غتسه - 2], 17) ^ ول٤ث(هش٠[غتسه - 2], 19) ^ هش٠[غتسه - 2] >>> 10;
-      هش٠[غتسه] = هش٠[غتسه - 16] + إ٤حإ + هش٠[غتسه - 7] + قي | 0;
-    }
-    let ظز = ات,
-      ج٩٢ر = ثحه,
-      قح = ذضق,
-      نغاس = ثج,
-      جش = ي٣,
-      د٥ص٠ = غإإ,
-      حظخ = سظو,
-      كح٤ن = هل٩;
-    for (let س٣ف = 0; س٣ف < 64; س٣ف++) {
-      const ص٢ = ول٤ث(جش, 6) ^ ول٤ث(جش, 11) ^ ول٤ث(جش, 25);
-      const صأ٣ = جش & د٥ص٠ ^ ~جش & حظخ;
-      const ك٤وم = كح٤ن + ص٢ + صأ٣ + ض٥[س٣ف] + هش٠[س٣ف] | 0;
-      const مغخ = ول٤ث(ظز, 2) ^ ول٤ث(ظز, 13) ^ ول٤ث(ظز, 22);
-      const فص = ظز & ج٩٢ر ^ ظز & قح ^ ج٩٢ر & قح;
-      const هر = مغخ + فص | 0;
-      {
-        كح٤ن = حظخ;
-        حظخ = د٥ص٠;
-        د٥ص٠ = جش;
-        جش = نغاس + ك٤وم | 0;
-        نغاس = قح;
-        قح = ج٩٢ر;
-        ج٩٢ر = ظز;
-        ظز = ك٤وم + هر | 0;
-      }
-    }
-    {
-      ات = ات + ظز | 0;
-      ثحه = ثحه + ج٩٢ر | 0;
-      ذضق = ذضق + قح | 0;
-      ثج = ثج + نغاس | 0;
-      ي٣ = ي٣ + جش | 0;
-    }
-    غإإ = غإإ + د٥ص٠ | 0;
-    سظو = سظو + حظخ | 0;
-    هل٩ = هل٩ + كح٤ن | 0;
-  }
-  const كإخ = يت => (محركالتشغيل(455) + (يت >>> 0).toString(16)).slice(-8);
-  return كإخ(ات) + كإخ(ثحه) + كإخ(ذضق) + كإخ(ثج) + كإخ(ي٣) + كإخ(غإإ) + كإخ(سظو) + كإخ(هل٩);
-};
-const م٤٩ن = (مس, د٢) => {
-  const ضلآم = مس.length > 64 ? ك٠٢(مب(مس)) : مس;
-  const آزض = new Uint8Array(64);
-  const حق = new Uint8Array(64);
-  for (let غو = 0; غو < 64; غو++) آزض[غو] = 54;
-  for (let و٨ك = 0; و٨ك < 64; و٨ك++) حق[و٨ك] = 92;
-  for (let ذآوإ = 0; ذآوإ < ضلآم.length; ذآوإ++) {
-    آزض[ذآوإ] ^= ضلآم[ذآوإ];
-    حق[ذآوإ] ^= ضلآم[ذآوإ];
-  }
-  const مص = new Uint8Array(آزض.length + د٢.length);
-  {
-    مص.set(آزض);
-    مص.set(د٢, آزض.length);
-  }
-  const زج٩ط = new Uint8Array(حق.length + 32);
-  زج٩ط.set(حق);
-  زج٩ط.set(ك٠٢(مب(مص)), حق.length);
-  return مب(زج٩ط);
-};
-const ب = [99, 124, 119, 123, 242, 107, 111, 197, 48, 1, 103, 43, 254, 215, 171, 118, 202, 130, 201, 125, 250, 89, 71, 240, 173, 212, 162, 175, 156, 164, 114, 192, 183, 253, 147, 38, 54, 63, 247, 204, 52, 165, 229, 241, 113, 216, 49, 21, 4, 199, 35, 195, 24, 150, 5, 154, 7, 18, 128, 226, 235, 39, 178, 117, 9, 131, 44, 26, 27, 110, 90, 160, 82, 59, 214, 179, 41, 227, 47, 132, 83, 209, 0, 237, 32, 252, 177, 91, 106, 203, 190, 57, 74, 76, 88, 207, 208, 239, 170, 251, 67, 77, 51, 133, 69, 249, 2, 127, 80, 60, 159, 168, 81, 163, 64, 143, 146, 157, 56, 245, 188, 182, 218, 33, 16, 255, 243, 210, 205, 12, 19, 236, 95, 151, 68, 23, 196, 167, 126, 61, 100, 93, 25, 115, 96, 129, 79, 220, 34, 42, 144, 136, 70, 238, 184, 20, 222, 94, 11, 219, 224, 50, 58, 10, 73, 6, 36, 92, 194, 211, 172, 98, 145, 149, 228, 121, 231, 200, 55, 109, 141, 213, 78, 169, 108, 86, 244, 234, 101, 122, 174, 8, 186, 120, 37, 46, 28, 166, 180, 198, 232, 221, 116, 31, 75, 189, 139, 138, 112, 62, 181, 102, 72, 3, 246, 14, 97, 53, 87, 185, 134, 193, 29, 158, 225, 248, 152, 17, 105, 217, 142, 148, 155, 30, 135, 233, 206, 85, 40, 223, 140, 161, 137, 13, 191, 230, 66, 104, 65, 153, 45, 15, 176, 84, 187, 22];
-const ج٧٧ = () => {
-  const و١ه = ب.slice();
-  const نقج٧ = [[0, 99], [82, 120], [160, 224], [27, 212]];
-  for (const [إع٩, خ١٩٦] of نقج٧) {
-    const ظطتط = و١ه[إع٩];
-    {
-      و١ه[إع٩] = و١ه[خ١٩٦];
-      و١ه[خ١٩٦] = ظطتط;
-    }
-  }
-  return و١ه;
-};
-const ه = جنز([75, 114, 154, 243, 29, 136, 197, 7, 190, 52, 97, 170, 9, 85, 226, 124]);
-const ذ = جنز([63, 145, 109, 4, 186, 39, 204, 88, 20, 249, 139, 224, 114, 74, 214, 1]);
-const شم = جنز([156, 78, 113, 178, 218, 56, 6, 245, 131, 204, 26, 71, 41, 232, 93, 191]);
-const كق = جنز([90, 31, 142, 60, 183, 146, 100, 13, 250, 72, 21, 123, 227, 201, 42, 134]);
-const نضد = شج٤ب => {
-  const قمث٠ = ع٣(شج٤ب);
-  const لعآ = 16 - قمث٠.length % 16;
-  const ل٥ = لعآ ^ 90;
-  const ي٥ = new Uint8Array(قمث٠.length + لعآ);
-  ي٥.set(قمث٠);
-  for (let مها١ = قمث٠.length; مها١ < ي٥.length; مها١++) ي٥[مها١] = ل٥;
-  const أهخ = ج٧٧();
-  const هت = ه;
-  const زاا = ذ.slice();
-  const بخم٦ = new Uint8Array(ي٥.length);
-  for (let سل = 0; سل < ي٥.length; سل += 16) {
-    const ر٨ = new Array(16);
-    for (let نثخ٨ = 0; نثخ٨ < 16; نثخ٨++) ر٨[نثخ٨] = ي٥[سل + نثخ٨] & 255 ^ زاا[نثخ٨];
-    for (let ح٨٢ = 0; ح٨٢ < 16; ح٨٢++) ر٨[ح٨٢] = أهخ[ر٨[ح٨٢]];
-    for (let ع٠ق = 0; ع٠ق < 16; ع٠ق++) ر٨[ع٠ق] = ر٨[ع٠ق] ^ هت[ع٠ق];
-    const رعأ = new Array(16);
-    for (let أإ = 0; أإ < 4; أإ++) for (let بخ = 0; بخ < 4; بخ++) رعأ[أإ * 4 + بخ] = ر٨[أإ * 4 + (بخ + أإ) % 4];
-    for (let طوخ = 0; طوخ < 16; طوخ++) {
-      بخم٦[سل + طوخ] = رعأ[طوخ];
-      زاا[طوخ] = رعأ[طوخ];
-    }
-  }
-  return ل(بخم٦);
-};
-const ث٠كج = قش٠د => {
-  const يز٣ب = لحت(قش٠د);
-  const مط = شم;
-  const ا٢نه = new Array(256);
-  for (let اأ٠ = 0; اأ٠ < 256; اأ٠++) ا٢نه[اأ٠] = اأ٠;
-  let اضل = 0;
-  for (let ج٦٤و = 0; ج٦٤و < 256; ج٦٤و++) {
-    اضل = اضل + ا٢نه[ج٦٤و] + مط[ج٦٤و % مط.length] & 255;
-    const قدضث = ا٢نه[ج٦٤و];
-    {
-      ا٢نه[ج٦٤و] = ا٢نه[اضل];
-      ا٢نه[اضل] = قدضث;
-    }
-  }
-  const فهبز = new Uint8Array(يز٣ب.length);
-  let خ٣ذ٠ = 0;
-  اضل = 0;
-  for (let ذ١ = 0; ذ١ < يز٣ب.length; ذ١++) {
-    {
-      خ٣ذ٠ = خ٣ذ٠ + 1 & 255;
-      اضل = اضل + ا٢نه[خ٣ذ٠] & 255;
-    }
-    const ث٦ = ا٢نه[خ٣ذ٠];
-    ا٢نه[خ٣ذ٠] = ا٢نه[اضل];
-    ا٢نه[اضل] = ث٦;
-    فهبز[ذ١] = يز٣ب[ذ١] ^ ا٢نه[ا٢نه[خ٣ذ٠] + ا٢نه[اضل] & 255];
-  }
-  let وض = محركالتشغيل(262);
-  for (let ض = 0; ض < فهبز.length;) {
-    const صثح = فهبز[ض];
-    if (!(صثح < 128)) {
-      if (صثح >= 192 && صثح < 224) {
-        وض += String.fromCharCode((صثح & 31) << 6 | فهبز[ض + 1] & 63);
-        ض += 2;
-      } else if (صثح >= 224 && صثح < 240) {
-        وض += String.fromCharCode((صثح & 15) << 12 | (فهبز[ض + 1] & 63) << 6 | فهبز[ض + 2] & 63);
-        ض += 3;
-      } else {
-        const زم = (صثح & 7) << 18 | (فهبز[ض + 1] & 63) << 12 | (فهبز[ض + 2] & 63) << 6 | فهبز[ض + 3] & 63;
-        {
-          وض += String.fromCharCode(55296 + (زم - 65536 >> 10), 56320 + (زم - 65536 & 1023));
-          ض += 4;
-        }
-      }
-    } else {
-      وض += String.fromCharCode(صثح);
-      ض++;
-    }
-  }
-  return وض;
-};
-const ششك = {
-  '128k': محركالتشغيل(332),
-  '192k': محركالتشغيل(332),
-  '320k': محركالتشغيل(463),
-  flac: محركالتشغيل(369),
-  flac24bit: محركالتشغيل(369),
-  hires: محركالتشغيل(452),
-  atmos: محركالتشغيل(291),
-  atmos_plus: محركالتشغيل(493),
-  master: محركالتشغيل(326)
-};
-const و = محركالتشغيل(462);
-const جيل = محركالتشغيل(308);
-const توو = محركالتشغيل(460);
-const ذع = محركالتشغيل(248);
-const كيل = 240000;
-const تي = محركالتشغيل(324);
-const ض١خ = () => {
-  let و١آص = محركالتشغيل(495);
-  try {
-    const سكشس = String(globalThis.lx?.env?.platform || محركالتشغيل(262)).toLowerCase();
-    if (!(سكشس.indexOf(محركالتشغيل(494)) !== -1)) if (!(سكشس.indexOf(محركالتشغيل(263)) !== -1)) {
-      if (!(سكشس.indexOf(محركالتشغيل(227)) !== -1)) {
-        if (سكشس.indexOf(محركالتشغيل(356)) !== -1) و١آص = محركالتشغيل(238);else و١آص = محركالتشغيل(416);
-      } else و١آص = محركالتشغيل(367);
-    } else و١آص = محركالتشغيل(492);
-  } catch (عع٤٦) {}
-  return محركالتشغيل(205) + و١آص + محركالتشغيل(398);
-};
-const ز٢ = ض١خ();
-let رذ = محركالتشغيل(262);
-let ثت = محركالتشغيل(262);
-let ي = 0;
-let تت٣ط = null;
-let ظل = 0;
-const وت٧ث = 30000;
-const غ = () => محركالتشغيل(421) + Math.random().toString(36).substring(2, 8) + Date.now().toString(36).slice(-4);
-const دخذ = (عذنن, ضيد, ض٣٦) => محركالتشغيل(321) + عذنن + ضيد + (ض٣٦ ? محركالتشغيل(374) + ض٣٦ : محركالتشغيل(262));
-const آ = async (كح, زذ, كلحي = true) => {
-  const قثأ = كح.indexOf(و) !== -1 ? كح.replace(و, جيل) : محركالتشغيل(262);
-  let ر٥ل٣ = null;
-  try {
-    ر٥ل٣ = await صصثر(كح, زذ);
-  } catch (ل٣) {
-    ر٥ل٣ = null;
-  }
-  const ح٠أم = !ر٥ل٣ || typeof ر٥ل٣.statusCode === محركالتشغيل(433) && ر٥ل٣.statusCode >= 500;
-  if (!ح٠أم) return ر٥ل٣;
-  if (!كلحي || !قثأ || قثأ === كح) {
-    if (ر٥ل٣) return ر٥ل٣;
-    throw new Error(محركالتشغيل(512));
-  }
-  return await صصثر(قثأ, زذ);
-};
-const ففات = async () => {
-  if (!رذ) رذ = غ();
-  const فد = دخذ(و, ذع, محركالتشغيل(216) + encodeURIComponent(رذ));
-  try {
-    const عإ = await آ(فد, {
-      method: محركالتشغيل(439),
-      timeout: 6000,
-      headers: {
-        'User-Agent': تي,
-        'X-Client': ز٢
-      }
-    });
-    const تفم = عإ.body && عإ.body.data && عإ.body.data.token;
-    return typeof تفم === محركالتشغيل(232) && تفم ? تفم : محركالتشغيل(262);
-  } catch (ذ٨) {
-    return محركالتشغيل(262);
-  }
-};
-const ب٠لج = async (سهدش = false) => {
-  if (!سهدش && ثت && Date.now() - ي <= كيل) return;
-  if (!تت٣ط) تت٣ط = ففات();
-  let ع٥ = محركالتشغيل(262);
-  try {
-    ع٥ = await تت٣ط;
-  } catch (خخزب) {
-    ع٥ = محركالتشغيل(262);
-  }
-  تت٣ط = null;
-  if (ع٥) {
-    ثت = ع٥;
-    ي = Date.now();
-  }
-};
-const ضوج = دنه => {
-  const عطش = دنه && دنه.auth;
-  if (!عطش) return false;
-  if (عطش.device_id === محركالتشغيل(515) || !!عطش.tk_error) return true;
-  return عطش.tk_mismatch === true && Date.now() - ظل >= وت٧ث;
-};
-const ق٨٢ط = async (ضغ, ل١حس = {}, ثظ = false) => {
-  await ب٠لج();
-  if (!ثت) throw new Error(محركالتشغيل(404));
-  const ي٤٨ = ل١حس.host || و;
-  const كمم = Object.keys(ضغ).map(خسغ => encodeURIComponent(خسغ) + محركالتشغيل(467) + encodeURIComponent(ضغ[خسغ] == null ? محركالتشغيل(262) : ضغ[خسغ])).join(محركالتشغيل(461));
-  const غمضل = await آ(دخذ(ي٤٨, توو, كمم), {
-    method: محركالتشغيل(439),
-    timeout: 10000,
-    headers: {
-      'User-Agent': تي,
-      'X-Token': ثت,
-      'X-Client': ز٢
-    }
-  }, ل١حس.allowFallback !== false);
-  if (!ثظ && ضوج(غمضل.body)) {
-    {
-      ظل = Date.now();
-      ثت = محركالتشغيل(262);
-      ي = 0;
-      تت٣ط = null;
-      await ب٠لج(true);
-    }
-    return await ق٨٢ط(ضغ, ل١حس, true);
-  }
-  return غمضل;
-};
-const ظط = (و١فآ, قج) => {
-  const ز٣ق = و١فآ.body;
-  if (و١فآ.statusCode === 403) throw new Error(قج + محركالتشغيل(465));
-  if (!ز٣ق || Number(ز٣ق.code) !== 200) {
-    throw new Error(قج + محركالتشغيل(329) + (ز٣ق && (ز٣ق.msg || ز٣ق.message) || محركالتشغيل(425) + و١فآ.statusCode));
-  }
-  return ز٣ق;
-};
-const مق٠ = [محركالتشغيل(281), محركالتشغيل(386)];
-const اع = محركالتشغيل(207);
-const خأ٩ = () => {
-  const ر٢ = محركالتشغيل(209);
-  let ززج = محركالتشغيل(262);
-  for (let وح = 0; وح < 10; وح++) ززج += ر٢[Math.floor(Math.random() * ر٢.length)];
-  return محركالتشغيل(446) + ززج;
-};
-const ثتغ = {
-  '128k': محركالتشغيل(448),
-  '320k': محركالتشغيل(504),
-  flac: محركالتشغيل(518),
-  flac24bit: محركالتشغيل(452),
-  hires: محركالتشغيل(452),
-  atmos: محركالتشغيل(452),
-  atmos_plus: محركالتشغيل(358),
-  master: محركالتشغيل(320)
-};
-const ح٥ = async (ظ٦, شيخ, إن) => {
-  const خب = [];
-  for (const غذر of مق٠) {
-    try {
-      const ج٠ث١ = await صصثر(غذر + محركالتشغيل(322), {
-        method: محركالتشغيل(428),
-        timeout: 10000,
-        headers: {
-          'Content-Type': محركالتشغيل(436),
-          'User-Agent': اع,
-          'x-request-id': خأ٩()
-        },
-        body: {
-          source: ظ٦,
-          rid: String(شيخ),
-          level: إن
-        }
-      });
-      const ضخزظ = ج٠ث١.body;
-      if (ضخزظ && ضخزظ.data && ضخزظ.data.url) return ضخزظ.data.url;
-      خب.push(غذر + محركالتشغيل(362) + (ضخزظ && (ضخزظ.message || ضخزظ.msg) || محركالتشغيل(425) + ج٠ث١.statusCode));
-    } catch (تنسم) {
-      خب.push(غذر + محركالتشغيل(362) + تنسم.message);
-    }
-  }
-  throw new Error(خب.join(محركالتشغيل(230)) || محركالتشغيل(350));
-};
-const جر٢ = محركالتشغيل(192);
-const ز٦ = {
-  '128k': محركالتشغيل(448),
-  '320k': محركالتشغيل(504),
-  flac: محركالتشغيل(518),
-  flac24bit: محركالتشغيل(452),
-  hires: محركالتشغيل(452),
-  atmos: محركالتشغيل(279),
-  atmos_plus: محركالتشغيل(323),
-  master: محركالتشغيل(320)
-};
-const س٥ = async (أن, أ٠٤) => {
-  const آا٥ي = ز٦[أ٠٤];
-  if (!آا٥ي) throw new Error(محركالتشغيل(343) + أ٠٤);
-  if (!أن) throw new Error(محركالتشغيل(483));
-  const أك٨ = جر٢ + محركالتشغيل(380) + encodeURIComponent(أن) + محركالتشغيل(347) + encodeURIComponent(آا٥ي);
-  const بي = await صصثر(أك٨, {
-    method: محركالتشغيل(439),
-    timeout: 15000,
-    headers: {
-      'X-API-key': محركالتشغيل(438),
-      'Accept': محركالتشغيل(436)
-    }
-  });
-  const ع٤٣ = بي.body;
-  if (!ع٤٣ || typeof ع٤٣ !== محركالتشغيل(204)) throw new Error(محركالتشغيل(486) + بي.statusCode + محركالتشغيل(393));
-  if (بي.statusCode === 401 || Number(ع٤٣.code) === 401 && !ع٤٣.data) {
-    throw new Error(محركالتشغيل(269) + (ع٤٣.msg || ع٤٣.message || محركالتشغيل(338)));
-  }
-  const ز٠١ق = ع٤٣.data && typeof ع٤٣.data === محركالتشغيل(204) ? ع٤٣.data : null;
-  if (Number(ع٤٣.code) !== 200 || !ز٠١ق || !ز٠١ق.url) {
-    throw new Error(محركالتشغيل(269) + (ع٤٣.msg || ع٤٣.message || محركالتشغيل(471) + ع٤٣.code + محركالتشغيل(393)));
-  }
-  const آه = typeof ز٠١ق.ekey === محركالتشغيل(232) ? ز٠١ق.ekey.trim() : محركالتشغيل(262);
-  const يغ = String(ز٠١ق.url);
-  if (آه) {
-    const يض = يغ.match(/\.([a-z0-9]{2,8})(?:\?|$)/i);
-    return {
-      url: يغ,
-      ekey: آه,
-      qmc2_ekey: آه,
-      ...(يض ? {
-        format: يض[1].toLowerCase()
-      } : {})
-    };
-  }
-  return يغ;
-};
-const ت = {
-  v2: محركالتشغيل(377),
-  v3: محركالتشغيل(260)
-};
-const يف = {
-  '128k': 6,
-  '320k': 8,
-  flac: 10,
-  hires: 11,
-  atmos: 13,
-  atmos_plus: 16,
-  master: 14,
-  flac24bit: 11
-};
-const ظف = محركالتشغيل(477);
-const حك = async (لم, إحتو, مخ٦) => {
-  const ضظآط = ت[لم] + محركالتشغيل(514) + encodeURIComponent(إحتو) + محركالتشغيل(340) + مخ٦;
-  const لذي = await صصثر(ضظآط, {
-    method: محركالتشغيل(439),
-    timeout: 12000,
-    headers: {
-      'User-Agent': ظف,
-      'Accept': محركالتشغيل(351)
-    }
-  });
-  const ب٠ح = لذي.body;
-  if (!ب٠ح || typeof ب٠ح !== محركالتشغيل(204)) {
-    throw new Error(محركالتشغيل(261) + لم + محركالتشغيل(328) + لذي.statusCode + محركالتشغيل(393));
-  }
-  const احخ = لم === محركالتشغيل(357) ? ب٠ح.code === 200 : ب٠ح.code === 0;
-  const غسو = ب٠ح.data && typeof ب٠ح.data === محركالتشغيل(204) ? ب٠ح.data : null;
-  if (!احخ || !غسو || !غسو.url) {
-    throw new Error(محركالتشغيل(261) + لم + محركالتشغيل(329) + (ب٠ح.message || ب٠ح.msg || محركالتشغيل(471) + ب٠ح.code + محركالتشغيل(393)));
-  }
-  return {
-    url: String(غسو.url),
-    tag: String(غسو.quality || محركالتشغيل(262)),
-    kbps: Number(غسو.kbps) || 0
-  };
-};
-const حص = زم٣س => {
-  const د٣ = زم٣س.tag.indexOf(محركالتشغيل(435)) !== -1 || /\/RS0\d/i.test(زم٣س.url) || زم٣س.kbps > 0 && زم٣س.kbps < 64;
-  if (د٣) return محركالتشغيل(488);
-  return محركالتشغيل(262);
-};
-const ذإ = async (دآذد, دن) => {
-  const نوا = await حك(دآذد, دن, يف[محركالتشغيل(332)]);
-  return نوا.url;
-};
-const فش٩ = دح => دح.tag.indexOf(محركالتشغيل(295)) !== -1 || دح.kbps >= 3000 || /\/AI0\d/i.test(دح.url);
-const جخجج = async (ذزو, خأعد, إه) => {
-  const مغفب = يف[إه];
-  if (مغفب === undefined) throw new Error(محركالتشغيل(261) + ذزو + محركالتشغيل(489) + إه);
-  if (!خأعد) throw new Error(محركالتشغيل(261) + ذزو + محركالتشغيل(214));
-  const دغ٠ = await حك(ذزو, خأعد, مغفب);
-  const مطخ = حص(دغ٠);
-  if (مطخ) throw new Error(محركالتشغيل(261) + ذزو + محركالتشغيل(329) + مطخ);
-  if (إه === محركالتشغيل(326) && !فش٩(دغ٠)) {
-    const يإ٣خ = ذزو === محركالتشغيل(357) ? محركالتشغيل(423) : محركالتشغيل(357);
-    try {
-      const آ٧ث = await حك(يإ٣خ, خأعد, مغفب);
-      if (فش٩(آ٧ث) && !حص(آ٧ث)) {
-        طت(محركالتشغيل(212) + ذزو + محركالتشغيل(307) + (دغ٠.tag || دغ٠.kbps + محركالتشغيل(318)) + محركالتشغيل(391) + يإ٣خ + محركالتشغيل(228));
-        return آ٧ث.url;
-      }
-    } catch (عت) {
-      طت(محركالتشغيل(212) + يإ٣خ + محركالتشغيل(313) + عت.message);
-    }
-  }
-  طت(محركالتشغيل(212) + ذزو + محركالتشغيل(229) + (دغ٠.tag || مغفب) + محركالتشغيل(274) + دغ٠.kbps + محركالتشغيل(318));
-  return دغ٠.url;
-};
-const ن٩يل = محركالتشغيل(237);
-const ظزطذ = {
-  '128k': {
-    dir: ن٩يل,
-    ext: محركالتشغيل(385)
-  },
-  '320k': {
-    dir: محركالتشغيل(415),
-    ext: محركالتشغيل(385)
-  },
-  flac: {
-    dir: محركالتشغيل(360),
-    ext: محركالتشغيل(240)
-  },
-  flac24bit: {
-    dir: محركالتشغيل(519),
-    ext: محركالتشغيل(240)
-  },
-  hires: {
-    dir: محركالتشغيل(519),
-    ext: محركالتشغيل(240)
-  },
-  atmos: {
-    dir: محركالتشغيل(458),
-    ext: محركالتشغيل(271)
-  },
-  master: {
-    dir: محركالتشغيل(255),
-    ext: محركالتشغيل(271)
-  }
-};
-const ضيوو = /(?:标清高清|歌曲下载)\/(?:MP3_(?:128|320)_16_Stero|flac(?:_24bit)?|wav_3d|wav_32bit)/i;
-const صه٧غ = (ددض, قو) => {
-  if (typeof ددض !== محركالتشغيل(232) || !ددض) return ددض;
-  const نعق = ظزطذ[قو];
-  if (!نعق) return ددض;
-  try {
-    const بثرو = decodeURIComponent(ددض);
-    const لد = بثرو.split(محركالتشغيل(374))[0];
-    const ضذر٣ = لد.slice(-نعق.ext.length).toLowerCase() === نعق.ext;
-    if (لد.indexOf(نعق.dir) !== -1 && ضذر٣) return ددض;
-    if (!ضيوو.test(لد)) {
-      طت(محركالتشغيل(451));
-      return ددض;
-    }
-    let كآ = لد.replace(ضيوو, نعق.dir);
-    كآ = كآ.replace(/\.(?:mp3|m4a|flac|wav)$/i, نعق.ext);
-    if (كآ === لد) return ددض;
-    return encodeURI(كآ);
-  } catch (م٩) {
-    طت(محركالتشغيل(516), م٩.message);
-    return ددض;
-  }
-};
-const إيت = {
-  master: [محركالتشغيل(326), محركالتشغيل(369), محركالتشغيل(463), محركالتشغيل(332)],
-  atmos: [محركالتشغيل(291), محركالتشغيل(369), محركالتشغيل(463), محركالتشغيل(332)],
-  hires: [محركالتشغيل(452), محركالتشغيل(369), محركالتشغيل(463), محركالتشغيل(332)],
-  flac24bit: [محركالتشغيل(316), محركالتشغيل(369), محركالتشغيل(463), محركالتشغيل(332)],
-  flac: [محركالتشغيل(369), محركالتشغيل(463), محركالتشغيل(332)],
-  '320k': [محركالتشغيل(463), محركالتشغيل(332)],
-  '128k': [محركالتشغيل(332)]
-};
-const هي٦ت = async إر => {
-  try {
-    const نع = await صصثر(إر, {
-      method: محركالتشغيل(280),
-      timeout: 5000,
-      headers: {
-        'User-Agent': محركالتشغيل(312)
-      }
-    });
-    return نع.statusCode >= 200 && نع.statusCode < 400;
-  } catch (تكد) {
-    return true;
-  }
-};
-const فع٩ = async (ع٨, حآ) => {
-  if (typeof ع٨ !== محركالتشغيل(232) || !ع٨) return ع٨;
-  const ج٢ذآ = إيت[حآ] || [حآ];
-  let جا٧ = ع٨;
-  for (let د٩ = 0; د٩ < ج٢ذآ.length; د٩++) {
-    const بخزخ = صه٧غ(ع٨, ج٢ذآ[د٩]);
-    if (!بخزخ) continue;
-    if (بخزخ === جا٧ && د٩ > 0) continue;
-    جا٧ = بخزخ;
-    if (بخزخ === ع٨) return بخزخ;
-    if (د٩ === ج٢ذآ.length - 1) return بخزخ;
-    if (await هي٦ت(بخزخ)) return بخزخ;
-    طت(محركالتشغيل(194), ج٢ذآ[د٩], محركالتشغيل(478), ج٢ذآ[د٩ + 1]);
-  }
-  return جا٧;
-};
-const لع = [{
-  name: محركالتشغيل(241),
-  fetch: async (حجأر, عآإق, يج) => {
-    const رض = String(يج?.songmid || يج?.id || حجأر || محركالتشغيل(262));
-    return await س٥(رض, عآإق);
-  }
-}, {
-  name: محركالتشغيل(341),
-  fetch: async (إاك, فأ٩, زش) => {
-    const جوخب = String(زش?.songmid || زش?.id || إاك || محركالتشغيل(262));
-    return await جخجج(محركالتشغيل(357), جوخب, فأ٩);
-  }
-}, {
-  name: محركالتشغيل(431),
-  fetch: async (صز, ظإل, سخ) => {
-    const تنح = String(سخ?.songmid || سخ?.id || صز || محركالتشغيل(262));
-    return await جخجج(محركالتشغيل(423), تنح, ظإل);
-  }
-}, {
-  name: محركالتشغيل(402),
-  fetch: async (شق, تثقه, عز) => {
-    if (تثقه !== محركالتشغيل(493)) throw new Error(محركالتشغيل(299));
-    const ص٠ل = String(عز?.songmid || عز?.id || شق || محركالتشغيل(262));
-    return await جخجج(محركالتشغيل(357), ص٠ل, محركالتشغيل(291));
-  }
-}, {
-  name: محركالتشغيل(511),
-  fetch: async (ني, خض, ه٦ثق) => {
-    if (خض !== محركالتشغيل(493)) throw new Error(محركالتشغيل(299));
-    const ز٤٣٥ = String(ه٦ثق?.songmid || ه٦ثق?.id || ني || محركالتشغيل(262));
-    return await جخجج(محركالتشغيل(423), ز٤٣٥, محركالتشغيل(291));
-  }
-}, {
-  name: محركالتشغيل(370),
-  fetch: async (غب, دغ, رألف) => {
-    const آغإ٥ = String(رألف?.songmid || رألف?.id || غب || محركالتشغيل(262));
-    if (!آغإ٥) throw new Error(محركالتشغيل(319));
-    const هحب٧ = ثتغ[دغ];
-    if (!هحب٧) throw new Error(محركالتشغيل(250) + دغ);
-    return await ح٥(محركالتشغيل(246), آغإ٥, هحب٧);
-  }
-}, {
-  name: محركالتشغيل(251),
-  fetch: async (غث٥آ, لجعب, عغل) => {
-    const حي = String(عغل?.songmid ?? محركالتشغيل(262));
-    if (!حي) throw new Error(محركالتشغيل(315));
-    const ط٢ = لجعب === محركالتشغيل(452) ? محركالتشغيل(316) : لجعب;
-    const إ١٧ = JSON.stringify({
-      mid: حي,
-      quality: ط٢
-    });
-    const ض٧ا = نضد(إ١٧);
-    const كجل = م٤٩ن(كق, ع٣(ض٧ا));
-    const ر٦ = await صصثر(محركالتشغيل(513), {
-      method: محركالتشغيل(428),
-      timeout: 15000,
-      headers: {
-        'User-Agent': محركالتشغيل(191),
-        'Accept': محركالتشغيل(224),
-        'Accept-Language': محركالتشغيل(503),
-        'Content-Type': محركالتشغيل(365),
-        'X-Sig': كجل
-      },
-      body: ض٧ا
-    });
-    const ظسي = ر٦.body;
-    if (!ظسي || typeof ظسي !== محركالتشغيل(204) || !ظسي.d) {
-      throw new Error(محركالتشغيل(265) + (ظسي?.error ? محركالتشغيل(329) + ظسي.error : محركالتشغيل(262)));
-    }
-    const فظ = JSON.parse(ث٠كج(ظسي.d));
-    if (!فظ.url) throw new Error(محركالتشغيل(381) + (فظ.error || محركالتشغيل(222)));
-    return فظ.url;
-  }
-}, {
-  name: محركالتشغيل(352),
-  fetch: async (آك١ت, خضح, ظر) => {
-    if (خضح !== محركالتشغيل(332)) throw new Error(محركالتشغيل(211));
-    const ذتهن = String(ظر?.songmid || ظر?.id || آك١ت || محركالتشغيل(262));
-    return await ذإ(محركالتشغيل(357), ذتهن);
-  }
-}];
-const ر = [{
-  name: محركالتشغيل(392),
-  fetch: async (أ١, ري٠آ, زطصأ) => {
-    const ا٠١ = زطصأ?.hash ?? أ١;
-    const نااس = await صصثر(محركالتشغيل(444), {
-      method: محركالتشغيل(428),
-      timeout: 10000,
-      headers: {
-        'Content-Type': محركالتشغيل(436),
-        'User-Agent': محركالتشغيل(311),
-        'X-Api-Key': محركالتشغيل(262)
-      },
-      body: {
-        source: محركالتشغيل(353),
-        musicId: ا٠١,
-        quality: ري٠آ
-      },
-      follow_max: 5
-    });
-    const حخ٦ = نااس.body;
-    if (!حخ٦ || isNaN(Number(حخ٦.code))) throw new Error(محركالتشغيل(406));
-    if (حخ٦.code === 200 && حخ٦.url) return حخ٦.url;
-    if (حخ٦.code === 403) throw new Error(محركالتشغيل(449));
-    if (حخ٦.code === 429) throw new Error(محركالتشغيل(206));
-    throw new Error(محركالتشغيل(376) + (حخ٦.message || محركالتشغيل(222)));
-  }
-}];
-const ا٦ث = محركالتشغيل(409);
-const طف٦ذ = محركالتشغيل(259);
-const ظح = {
-  '128k': محركالتشغيل(476),
-  '320k': محركالتشغيل(464),
-  flac: محركالتشغيل(474),
-  flac24bit: محركالتشغيل(217),
-  hires: محركالتشغيل(217),
-  atmos: محركالتشغيل(333),
-  atmos_plus: محركالتشغيل(325),
-  master: محركالتشغيل(400)
-};
-const هسآا = async (جق٢, ضه) => {
-  const آذأ = ظح[ضه];
-  if (!آذأ) throw new Error(محركالتشغيل(389) + ضه);
-  if (!جق٢) throw new Error(محركالتشغيل(375));
-  const ننآ = ا٦ث + محركالتشغيل(215) + encodeURIComponent(طف٦ذ) + محركالتشغيل(382) + encodeURIComponent(جق٢) + محركالتشغيل(270) + encodeURIComponent(آذأ);
-  const طب = await صصثر(ننآ, {
-    method: محركالتشغيل(439),
-    timeout: 15000,
-    headers: {
-      'User-Agent': محركالتشغيل(293),
-      'Accept': محركالتشغيل(436)
-    }
-  });
-  const لعش٥ = طب.body;
-  if (!لعش٥ || typeof لعش٥ !== محركالتشغيل(204)) throw new Error(محركالتشغيل(349) + طب.statusCode + محركالتشغيل(393));
-  if (Number(لعش٥.code) !== 200) throw new Error(محركالتشغيل(290) + (لعش٥.msg || محركالتشغيل(408) + لعش٥.code));
-  const يش٢ع = لعش٥.data && typeof لعش٥.data === محركالتشغيل(204) ? لعش٥.data : null;
-  if (!يش٢ع) throw new Error(محركالتشغيل(296));
-  const اصطي = typeof يش٢ع.url === محركالتشغيل(232) ? يش٢ع.url : محركالتشغيل(262);
-  if (!/^https?:\/\//i.test(اصطي)) throw new Error(محركالتشغيل(437));
-  const هف = typeof يش٢ع.format === محركالتشغيل(232) ? يش٢ع.format.toLowerCase() : محركالتشغيل(262);
-  const كا = typeof يش٢ع.ekey === محركالتشغيل(232) ? يش٢ع.ekey.trim() : محركالتشغيل(262);
-  if (هف === محركالتشغيل(231) || هف === محركالتشغيل(294) || هف === محركالتشغيل(384) || كا) {
-    if (!كا) throw new Error(محركالتشغيل(196));
-    return {
-      url: اصطي,
-      ekey: كا,
-      format: هف
-    };
-  }
-  return اصطي;
-};
-const اثظ = [{
-  name: محركالتشغيل(337),
-  fetch: async (صجكث, إفظ, حيص٢) => {
-    const إظل٤ = String(حيص٢?.rid || حيص٢?.songId || حيص٢?.songmid || حيص٢?.id || صجكث || محركالتشغيل(262)).trim();
-    return await هسآا(إظل٤, إفظ);
-  }
-}, {
-  name: محركالتشغيل(429),
-  fetch: async (مضرم, لض, ث٥) => {
-    const دززظ = ششك[لض] || محركالتشغيل(326);
-    const غاظ = ث٥?.songmid || ث٥?.id || ث٥?.hash || ث٥?.songId || ث٥?.musicId || مضرم;
-    if (!غاظ) throw new Error(محركالتشغيل(395));
-    const خبإ = String(غاظ).trim();
-    return محركالتشغيل(506) + encodeURIComponent(خبإ) + محركالتشغيل(347) + دززظ + محركالتشغيل(517);
-  }
-}, {
-  name: محركالتشغيل(481),
-  fetch: async (و٦ثط, س٣٩, قط٢) => {
-    const نكس = قط٢?.hash || قط٢?.songmid || قط٢?.rid || قط٢?.id || و٦ثط;
-    if (!نكس) throw new Error(محركالتشغيل(487));
-    const زأ = {
-      atmos: محركالتشغيل(291),
-      atmos_plus: محركالتشغيل(493),
-      master: محركالتشغيل(326)
-    };
-    const طأفم = زأ[س٣٩];
-    if (!طأفم) throw new Error(محركالتشغيل(193));
-    const ذ٢ت = await صصثر(محركالتشغيل(479), {
-      method: محركالتشغيل(428),
-      timeout: 10000,
-      headers: {
-        'Content-Type': محركالتشغيل(436),
-        'User-Agent': محركالتشغيل(254)
-      },
-      body: {
-        source: محركالتشغيل(355),
-        rid: نكس,
-        level: طأفم
-      }
-    });
-    const بعع = ذ٢ت.body;
-    if (بعع?.data?.url) return بعع.data.url;
-    throw new Error(محركالتشغيل(379));
-  }
-}, {
-  name: محركالتشغيل(342),
-  fetch: async (ظ٨, ثو, ثخف٠) => {
-    const حض٤ = ثخف٠?.hash || ثخف٠?.songmid || ثخف٠?.rid || ثخف٠?.id || ظ٨;
-    if (!حض٤) throw new Error(محركالتشغيل(298));
-    const خخت = {
-      '128k': محركالتشغيل(332),
-      '320k': محركالتشغيل(463),
-      flac: محركالتشغيل(369),
-      flac24bit: محركالتشغيل(316),
-      hires: محركالتشغيل(452)
-    };
-    const جقإ٥ = خخت[ثو];
-    if (!جقإ٥) throw new Error(محركالتشغيل(414));
-    const فيخ٦ = await صصثر(محركالتشغيل(444), {
-      method: محركالتشغيل(428),
-      timeout: 10000,
-      headers: {
-        'Content-Type': محركالتشغيل(436),
-        'User-Agent': محركالتشغيل(252),
-        'X-Api-Key': محركالتشغيل(262)
-      },
-      body: {
-        source: محركالتشغيل(355),
-        musicId: حض٤,
-        quality: جقإ٥
-      },
-      follow_max: 5
-    });
-    const ك٠ح٤ = فيخ٦.body;
-    if (!ك٠ح٤ || isNaN(Number(ك٠ح٤.code))) throw new Error(محركالتشغيل(509));
-    if (ك٠ح٤.code === 200 && ك٠ح٤.url) return ك٠ح٤.url;
-    if (ك٠ح٤.code === 403) throw new Error(محركالتشغيل(445));
-    if (ك٠ح٤.code === 429) throw new Error(محركالتشغيل(317));
-    throw new Error(محركالتشغيل(502) + (ك٠ح٤.message || محركالتشغيل(222)));
-  }
-}];
-const ف = [{
-  name: محركالتشغيل(288),
-  fetch: async (ك١, خسوغ, ضفظأ) => {
-    const هظض = ضفظأ?.hash || ضفظأ?.songmid || ضفظأ?.id || ك١;
-    if (!هظض) throw new Error(محركالتشغيل(507));
-    const قوغ = {
-      '128k': محركالتشغيل(448),
-      '320k': محركالتشغيل(504),
-      flac: محركالتشغيل(518),
-      hires: محركالتشغيل(452),
-      atmos: محركالتشغيل(291),
-      master: محركالتشغيل(273)
-    };
-    const إ٦ = قوغ[خسوغ];
-    if (!إ٦) throw new Error(محركالتشغيل(314));
-    const ا١ = await صصثر(محركالتشغيل(479), {
-      method: محركالتشغيل(428),
-      timeout: 10000,
-      headers: {
-        'Content-Type': محركالتشغيل(436),
-        'User-Agent': محركالتشغيل(254)
-      },
-      body: {
-        source: محركالتشغيل(410),
-        rid: هظض,
-        level: إ٦
-      }
-    });
-    const ت٧ = ا١.body;
-    if (ت٧?.data?.url) return ت٧.data.url;
-    throw new Error(محركالتشغيل(505));
-  }
-}, {
-  name: محركالتشغيل(277),
-  fetch: async (شذآ, ج٤ي, خمكظ) => {
-    const وف = خمكظ?.hash || خمكظ?.songmid || خمكظ?.id || شذآ;
-    if (!وف) throw new Error(محركالتشغيل(473));
-    const حصآر = {
-      '128k': محركالتشغيل(332),
-      '320k': محركالتشغيل(463),
-      flac: محركالتشغيل(369)
-    };
-    const أث٦٢ = حصآر[ج٤ي];
-    if (!أث٦٢) throw new Error(محركالتشغيل(201));
-    const أق٢ = محركالتشغيل(424).replace(محركالتشغيل(466), encodeURIComponent(وف)).replace(محركالتشغيل(310), encodeURIComponent(أث٦٢));
-    const قن = await صصثر(أق٢, {
-      method: محركالتشغيل(439),
-      timeout: 10000,
-      headers: {
-        'User-Agent': محركالتشغيل(254),
-        'X-Card-Key': محركالتشغيل(447)
-      }
-    });
-    const ك٩٤٧ = قن.body;
-    if (ك٩٤٧ && ك٩٤٧.url) return ك٩٤٧.url;
-    if (ك٩٤٧ && ك٩٤٧.data && ك٩٤٧.data.url) return ك٩٤٧.data.url;
-    throw new Error(محركالتشغيل(253));
-  }
-}, {
-  name: محركالتشغيل(233),
-  fetch: async (وسغ, ذ٥٧, ظعحآ) => {
-    const غ٩٤ج = ظعحآ?.hash || ظعحآ?.songmid || ظعحآ?.id || وسغ;
-    if (!غ٩٤ج) throw new Error(محركالتشغيل(282));
-    const ش١ = {
-      '128k': محركالتشغيل(332),
-      '320k': محركالتشغيل(463),
-      flac: محركالتشغيل(369),
-      hires: محركالتشغيل(452),
-      atmos: محركالتشغيل(291),
-      master: محركالتشغيل(326)
-    };
-    const أو = ش١[ذ٥٧];
-    if (!أو) throw new Error(محركالتشغيل(200));
-    const حمه = String(ظعحآ?.hash || غ٩٤ج);
-    const شآزخ = await ق٨٢ط({
-      source: محركالتشغيل(410),
-      quality: أو,
-      songmid: String(غ٩٤ج),
-      albumId: ظعحآ?.albumId || محركالتشغيل(262),
-      mainHash: حمه,
-      hash: حمه
-    });
-    const حه = ظط(شآزخ, محركالتشغيل(233));
-    if (حه.url) return حه.url;
-    if (حه.data && حه.data.url) return حه.data.url;
-    throw new Error(محركالتشغيل(202));
-  }
-}];
-const د٧ = محركالتشغيل(345);
-const أض = محركالتشغيل(496);
-const جع = (ذإحض, ن٤ا٦ = 0) => {
-  if (ن٤ا٦ > 6 || ذإحض == null) return محركالتشغيل(262);
-  if (typeof ذإحض === محركالتشغيل(232)) return /^https?:\/\//i.test(ذإحض.trim()) ? ذإحض.trim() : محركالتشغيل(262);
-  if (typeof ذإحض !== محركالتشغيل(204)) return محركالتشغيل(262);
-  const صإهو = [محركالتشغيل(468), محركالتشغيل(292), محركالتشغيل(456), محركالتشغيل(405), محركالتشغيل(420)];
-  for (const ذث of صإهو) {
-    if (Object.prototype.hasOwnProperty.call(ذإحض, ذث)) {
-      const ع٠شط = جع(ذإحض[ذث], ن٤ا٦ + 1);
-      if (ع٠شط) return ع٠شط;
-    }
-  }
-  return محركالتشغيل(262);
-};
-const تبعض = async (ع٤ب, تس٦) => {
-  let سز = محركالتشغيل(262);
-  for (let تف٩ = 0; تف٩ < 32; تف٩++) سز += Math.floor(Math.random() * 16).toString(16);
-  const ككجم = د٧ + محركالتشغيل(378) + encodeURIComponent(ع٤ب) + محركالتشغيل(442) + تس٦;
-  const ضت = await صصثر(ككجم, {
-    method: محركالتشغيل(439),
-    timeout: 8000,
-    headers: {
-      'User-Agent': أض,
-      'channel': محركالتشغيل(264),
-      'token': محركالتشغيل(262),
-      'aversionid': سز
-    }
-  });
-  const ذط = ضت.body;
-  if (ذط && String(ذط.code) === محركالتشغيل(256)) {
-    const مو = جع(ذط.data) || جع(ذط);
-    if (مو) return مو;
-  }
-  const ي١زذ = ذط && ذط.data && ذط.data.dialogInfo && ذط.data.dialogInfo.text;
-  throw new Error(محركالتشغيل(275) + تس٦ + محركالتشغيل(329) + (ي١زذ || ذط && ذط.info || محركالتشغيل(471) + (ذط && ذط.code) + محركالتشغيل(393)));
-};
-const صأب = [{
-  name: محركالتشغيل(372),
-  fetch: async (ص٤٨٩, أق, غط) => {
-    const شتض = غط?.id || غط?.songId || غط?.songmid || ص٤٨٩ || محركالتشغيل(262);
-    const ن٦ = String(شتض).replace(/^mg_/, محركالتشغيل(262));
-    if (!ن٦) throw new Error(محركالتشغيل(219));
-    let صف٦٧ = محركالتشغيل(262);
-    try {
-      صف٦٧ = await تبعض(ن٦, محركالتشغيل(411));
-    } catch (م٠را) {
-      صف٦٧ = await تبعض(ن٦, محركالتشغيل(225));
-    }
-    return await فع٩(صف٦٧, أق);
-  }
-}, {
-  name: محركالتشغيل(268),
-  fetch: async (زض, خضسخ, جمبل) => {
-    const ذخح = String(جمبل?.songmid || جمبل?.id || زض || محركالتشغيل(262)).replace(/^mg_/, محركالتشغيل(262));
-    if (!ذخح) throw new Error(محركالتشغيل(289));
-    const اجنز = await ق٨٢ط({
-      source: محركالتشغيل(440),
-      name: جمبل?.name || جمبل?.title || محركالتشغيل(262),
-      singer: جمبل?.singer || جمبل?.artist || محركالتشغيل(262),
-      songmid: ذخح,
-      interval: جمبل?.interval || محركالتشغيل(262),
-      albumName: جمبل?.albumName || جمبل?.album || محركالتشغيل(262),
-      quality: محركالتشغيل(332)
-    });
-    const ظ١ش = ظط(اجنز, محركالتشغيل(268));
-    const عاط = ظ١ش.url || ظ١ش.data && ظ١ش.data.url || محركالتشغيل(262);
-    if (!عاط) throw new Error(محركالتشغيل(247));
-    return await فع٩(عاط, خضسخ);
-  }
-}, {
-  name: محركالتشغيل(198),
-  fetch: async (ف٩, ظح٧, غإ) => {
-    const غ٣أم = String(غإ?.songmid || غإ?.id || ف٩ || محركالتشغيل(262)).replace(/^mg_/, محركالتشغيل(262));
-    if (!غ٣أم) throw new Error(محركالتشغيل(361));
-    const ظ٤ = await ح٥(محركالتشغيل(469), غ٣أم, محركالتشغيل(448));
-    return await فع٩(ظ٤, ظح٧);
-  }
-}];
-const ظ = /douyinvod|\/video\/tos\//i;
-const ح٣ = /\/lx\/api\/redirect\.php|\/stream\?url=|[?&]u=[A-Za-z0-9+_=-]{16,}/i;
-const ج٩٤ = آإ٩ => {
-  if (typeof آإ٩ !== محركالتشغيل(232) || !/^https?:\/\//i.test(آإ٩)) return false;
-  if (ظ.test(آإ٩)) return false;
-  if (ح٣.test(آإ٩)) return true;
-  const هك = (/^https?:\/\/([^/:?#]+)/i.exec(آإ٩) || [محركالتشغيل(262), محركالتشغيل(262)])[1];
-  return هك === و || هك === جيل || /(^|\.)zddyr\.top$/i.test(هك);
-};
-const ط٠٩ = (م٨ك, ض١س, كط٣) => ({
-  name: م٨ك,
-  fetch: async (صفب, نكيد, هزثص) => {
-    const آطبط = String(هزثص?.songmid || هزثص?.id || صفب || محركالتشغيل(262));
-    if (!آطبط) throw new Error(م٨ك + محركالتشغيل(214));
-    const هفو = {
-      source: محركالتشغيل(441),
-      name: هزثص?.name || محركالتشغيل(262),
-      singer: هزثص?.singer || محركالتشغيل(262),
-      songmid: آطبط,
-      interval: هزثص?.interval || محركالتشغيل(262),
-      albumName: هزثص?.albumName || هزثص?.album || محركالتشغيل(262),
-      quality: نكيد || محركالتشغيل(262)
-    };
-    const ش٩كش = await ق٨٢ط(هفو, {
-      host: ض١س,
-      allowFallback: كط٣
-    });
-    const وهكك = ظط(ش٩كش, م٨ك);
-    const شع٦ = وهكك.data && typeof وهكك.data === محركالتشغيل(204) ? وهكك.data : {};
-    const جت١ = [شع٦.url, شع٦.stream_url, وهكك.url, وهكك.stream_url];
-    let ضظت = محركالتشغيل(262);
-    for (const حعقن of جت١) {
-      if (ج٩٤(حعقن)) {
-        ضظت = حعقن;
-        break;
-      }
-    }
-    if (!ضظت) {
-      const زص = [].concat(جت١, [شع٦.source_url, وهكك.source_url]).find(خ٧ث => typeof خ٧ث === محركالتشغيل(232) && /^https?:\/\//i.test(خ٧ث));
-      if (زص && ظ.test(زص)) {
-        throw new Error(م٨ك + محركالتشغيل(306));
-      }
-      throw new Error(م٨ك + محركالتشغيل(245));
-    }
-    const ت٩ = شع٦.key || وهكك.key || محركالتشغيل(262);
-    if (ت٩ && !/[?&]key=/.test(ضظت)) {
-      ضظت += (ضظت.indexOf(محركالتشغيل(374)) !== -1 ? محركالتشغيل(461) : محركالتشغيل(374)) + محركالتشغيل(412) + encodeURIComponent(ت٩);
-    }
-    return ضظت;
-  }
-});
-const صس٤ = محركالتشغيل(430);
-const سأمش = {
-  '128k': محركالتشغيل(335),
-  '320k': محركالتشغيل(336),
-  flac: محركالتشغيل(383),
-  master: محركالتشغيل(403),
-  hires: محركالتشغيل(304),
-  flac24bit: محركالتشغيل(304),
-  atmos: محركالتشغيل(387),
-  atmos_plus: محركالتشغيل(387)
-};
-const ععمل = (ط٥٤, أيد) => {
-  const رلظ = Array.isArray(ط٥٤.qualities) ? ط٥٤.qualities : [];
-  for (const يغ٨ of رلظ) {
-    if (!يغ٨ || typeof يغ٨.code !== محركالتشغيل(232)) continue;
-    if (String(يغ٨.code).toUpperCase() !== أيد) continue;
-    return يغ٨;
-  }
-  return null;
-};
-const ن = async (ظهبط, ق٨ع٧) => {
-  const إطبك = سأمش[ق٨ع٧];
-  if (!إطبك) throw new Error(محركالتشغيل(510) + ق٨ع٧);
-  if (!ظهبط) throw new Error(محركالتشغيل(427));
-  const فف = صس٤ + محركالتشغيل(380) + encodeURIComponent(ظهبط) + محركالتشغيل(340) + إطبك;
-  const عح = await صصثر(فف, {
-    method: محركالتشغيل(439),
-    timeout: 15000,
-    headers: {
-      'key': محركالتشغيل(438),
-      'Accept': محركالتشغيل(436)
-    }
-  });
-  const بعقم = عح.body;
-  if (!بعقم || typeof بعقم !== محركالتشغيل(204)) throw new Error(محركالتشغيل(344) + عح.statusCode + محركالتشغيل(393));
-  const خ٤ه = بعقم.data && typeof بعقم.data === محركالتشغيل(204) ? بعقم.data : null;
-  if (Number(بعقم.code) !== 0 || !خ٤ه) {
-    throw new Error(محركالتشغيل(434) + (بعقم.msg || بعقم.message || محركالتشغيل(234) + بعقم.code + محركالتشغيل(393)));
-  }
-  const كلهن = String(خ٤ه.actual_code || محركالتشغيل(262)).toUpperCase();
-  const قكطر = إطبك === محركالتشغيل(387) ? /^Q05[ab]?$/i.test(كلهن) : كلهن === إطبك || new RegExp(محركالتشغيل(459) + إطبك + محركالتشغيل(359), محركالتشغيل(197)).test(كلهن);
-  if (!قكطر) throw new Error(محركالتشغيل(309) + إطبك + محركالتشغيل(223) + (كلهن || محركالتشغيل(278)));
-  const كر = typeof خ٤ه.url === محركالتشغيل(232) ? خ٤ه.url : محركالتشغيل(262);
-  if (!/^https?:\/\//i.test(كر)) throw new Error(محركالتشغيل(470));
-  if (خ٤ه.encrypted === false && خ٤ه.playable === true) return كر;
-  if (خ٤ه.encrypted === true || خ٤ه.playable === false) {
-    const ف١٢ = ععمل(خ٤ه, كلهن);
-    const تمزص = ف١٢ && typeof ف١٢.spade_a === محركالتشغيل(232) ? ف١٢.spade_a.trim() : محركالتشغيل(262);
-    if (!تمزص) throw new Error(محركالتشغيل(334) + كلهن + محركالتشغيل(331));
-    const كث = ف١٢ && typeof ف١٢.vtype === محركالتشغيل(232) ? ف١٢.vtype.toLowerCase() : محركالتشغيل(284);
-    const نحن = {
-      url: كر,
-      spade_a: تمزص,
-      format: كث
-    };
-    if (ف١٢ && typeof ف١٢.kid === محركالتشغيل(232) && ف١٢.kid) نحن.kid = ف١٢.kid;
-    return نحن;
-  }
-  throw new Error(محركالتشغيل(443) + خ٤ه.encrypted + محركالتشغيل(199) + خ٤ه.playable + محركالتشغيل(393));
-};
-const شفض = {
-  name: محركالتشغيل(327),
-  fetch: async (تم, بقن, إج) => {
-    const من٦ = String(إج?.songmid || إج?.id || تم || محركالتشغيل(262));
-    return await ن(من٦, بقن);
-  }
-};
-const ق١٧ = [شفض, ط٠٩(محركالتشغيل(218), و, true), ط٠٩(محركالتشغيل(208), جيل, false)];
-const حرط = محركالتشغيل(258);
-const جج = محركالتشغيل(438);
-const ث٧ص = {
-  '128k': محركالتشغيل(332),
-  '320k': محركالتشغيل(463),
-  flac: محركالتشغيل(369),
-  flac24bit: محركالتشغيل(452),
-  hires: محركالتشغيل(452),
-  atmos: محركالتشغيل(291),
-  master: محركالتشغيل(326)
-};
-const ين = نج => {
-  const ف٥عإ = Array.isArray(نج.items) ? نج.items : [];
-  for (const بآكز of ف٥عإ) {
-    if (!بآكز || typeof بآكز !== محركالتشغيل(204)) continue;
-    const ثت٧ز = Array.isArray(بآكز.urls) ? بآكز.urls : [];
-    for (const طض of ثت٧ز) {
-      if (typeof طض === محركالتشغيل(232) && /^https?:\/\//i.test(طض)) return طض;
-    }
-    const اآل = typeof بآكز.filename === محركالتشغيل(232) ? بآكز.filename : محركالتشغيل(262);
-    const خ٠سث = typeof بآكز.vkey === محركالتشغيل(232) ? بآكز.vkey : محركالتشغيل(262);
-    const عإج = Array.isArray(نج.servers) ? نج.servers : [];
-    if (اآل && خ٠سث) {
-      for (const كو of عإج) {
-        if (typeof كو === محركالتشغيل(232) && /^https?:\/\//i.test(كو)) {
-          return كو.replace(/\/+$/, محركالتشغيل(262)) + محركالتشغيل(484) + اآل + محركالتشغيل(348) + خ٠سث;
-        }
-      }
-    }
-  }
-  return محركالتشغيل(262);
-};
-const آر = [{
-  name: محركالتشغيل(475),
-  fetch: async (سذ, تص٩, رإ) => {
-    const تد = String(رإ?.songmid || رإ?.id || سذ || محركالتشغيل(262));
-    if (!تد) throw new Error(محركالتشغيل(297));
-    const شإ٥ = ث٧ص[تص٩] || تص٩ || محركالتشغيل(463);
-    const ح٤ = حرط + محركالتشغيل(422) + encodeURIComponent(شإ٥) + محركالتشغيل(283) + encodeURIComponent(تد);
-    const آأأب = await صصثر(ح٤, {
-      method: محركالتشغيل(439),
-      timeout: 15000,
-      headers: {
-        'X-API-key': جج
-      }
-    });
-    const عش = آأأب.body;
-    if (آأأب.statusCode === 401) throw new Error(محركالتشغيل(272));
-    if (!عش || typeof عش !== محركالتشغيل(204)) {
-      throw new Error(محركالتشغيل(363) + آأأب.statusCode + محركالتشغيل(398));
-    }
-    if (عش.ok === false || عش.error && !Array.isArray(عش.items)) {
-      throw new Error(محركالتشغيل(195) + (عش.error || محركالتشغيل(330)));
-    }
-    const خايل = ين(عش);
-    if (!خايل) throw new Error(محركالتشغيل(388));
-    return خايل;
-  }
-}];
-const إظ = new Map();
-const أطدذ = new Map();
-const غت = [];
-const ا٨ = ما => new Promise(ههبر => setTimeout(ههبر, ما));
-const أذ = async () => {
-  const ثشع = Date.now() + إرص٩;
-  for (;;) {
-    const حفظص = Date.now();
-    while (غت.length > 0 && حفظص - غت[0] >= غن) {
-      غت.shift();
-    }
-    if (غت.length < أ) {
-      غت.push(حفظص);
-      return;
-    }
-    const آي = غن - (حفظص - غت[0]) + 10;
-    if (Date.now() + آي > ثشع) {
-      throw new Error(محركالتشغيل(287) + أ + محركالتشغيل(394) + غن / 1000 + محركالتشغيل(239));
-    }
-    {
-      طت(محركالتشغيل(276), آي, محركالتشغيل(396));
-      await ا٨(آي);
-    }
-  }
-};
-const ظأغا = () => {
-  const شجر = Date.now();
-  for (const [ز٩٨ث, غي] of إظ) {
-    if (غي.expire <= شجر) إظ.delete(ز٩٨ث);
-  }
-  while (إظ.size > ج) {
-    const د٦٥و = إظ.keys().next();
-    if (د٦٥و.done) break;
-    إظ.delete(د٦٥و.value);
-  }
-};
-const ها = async (عخش, ث٩مت) => {
-  const ن٨ = Date.now();
-  const إ٧ = إظ.get(عخش);
-  if (إ٧) {
-    if (إ٧.expire > ن٨) {
-      طت(محركالتشغيل(266), عخش, محركالتشغيل(213), Math.round((إ٧.expire - ن٨) / 1000) + محركالتشغيل(221));
-      return إ٧.url;
-    }
-    إظ.delete(عخش);
-  }
-  const ممأن = أطدذ.get(عخش);
-  if (ممأن) {
-    طت(محركالتشغيل(354), عخش);
-    return ممأن;
-  }
-  const إخ = (async () => {
-    await أذ();
-    const هإ٧ع = await ث٩مت();
-    إظ.set(عخش, {
-      url: هإ٧ع,
-      expire: Date.now() + اصو
-    });
-    if (إظ.size > ج) ظأغا();
-    return هإ٧ع;
-  })();
-  أطدذ.set(عخش, إخ);
-  try {
-    return await إخ;
-  } finally {
-    أطدذ.delete(عخش);
-  }
-};
-const ص = async (إ٨, شج, س٧ع) => {
-  const اعتس = إ٨ === محركالتشغيل(410) ? شج?.hash || شج?.songmid || شج?.id : إ٨ === محركالتشغيل(355) ? شج?.rid || شج?.songmid || شج?.hash || شج?.id : شج?.songmid || شج?.hash || شج?.id;
-  if (!اعتس) throw new Error(محركالتشغيل(432));
-  let حمع = {
-    tx: لع,
-    wy: ر,
-    kw: اثظ,
-    kg: ف,
-    mg: صأب,
-    qs: ق١٧,
-    sd: ق١٧,
-    joox: آر
-  }[إ٨];
-  if (!حمع) throw new Error(محركالتشغيل(450) + إ٨);
-  if (إ٨ === محركالتشغيل(355) && ![محركالتشغيل(291), محركالتشغيل(493), محركالتشغيل(326)].includes(س٧ع)) {
-    حمع = حمع.filter(حج => حج.name !== محركالتشغيل(429));
-  }
-  const ي٠ل = إ٨ + محركالتشغيل(417) + اعتس + محركالتشغيل(417) + س٧ع;
-  const رب = await ها(ي٠ل, async () => {
-    const كثوم = [];
-    for (const ضثك of حمع) {
-      try {
-        console.log(محركالتشغيل(366) + إ٨ + محركالتشغيل(491) + ضثك.name + محركالتشغيل(364) + اعتس + محركالتشغيل(390) + س٧ع);
-        const عر٥٤ = await ضثك.fetch(اعتس, س٧ع, شج);
-        if (عر٥٤) {
-          console.log(محركالتشغيل(366) + إ٨ + محركالتشغيل(407) + ضثك.name + محركالتشغيل(301));
-          return عر٥٤;
-        }
-      } catch (وغ) {
-        كثوم.push(ضثك.name + محركالتشغيل(329) + وغ.message);
-        console.log(محركالتشغيل(366) + إ٨ + محركالتشغيل(407) + ضثك.name + محركالتشغيل(508) + وغ.message);
-      }
-    }
-    throw new Error(محركالتشغيل(371) + حمع.length + محركالتشغيل(257) + كثوم.join(محركالتشغيل(419)));
-  });
-  return رب;
-};
-مه(رر٧.request, ({
-  action: ب٢,
-  source: شرط,
-  info: شر٥
-}) => {
-  switch (ب٢) {
-    case محركالتشغيل(456):
-      return ص(شرط, شر٥.musicInfo, شر٥.type).then(ق٧دط => Promise.resolve(ق٧دط)).catch(همق => Promise.reject(همق));
-    default:
-      return Promise.reject(محركالتشغيل(210) + ب٢);
-  }
-});
-const رآ٢ = {};
-س.forEach(ط٩ => {
-  const اكأ٨ = {
-    tx: محركالتشغيل(497),
-    wy: محركالتشغيل(500),
-    kw: محركالتشغيل(472),
-    kg: محركالتشغيل(303),
-    mg: محركالتشغيل(249),
-    qs: محركالتشغيل(242),
-    sd: محركالتشغيل(242),
-    joox: محركالتشغيل(499)
-  };
-  رآ٢[ط٩] = {
-    name: اكأ٨[ط٩] || ط٩,
-    type: محركالتشغيل(300),
-    actions: [محركالتشغيل(456)],
-    qualitys: ر٠[ط٩]
-  };
-});
-ثقو(رر٧.inited, {
-  status: true,
-  openDevTools: false,
-  sources: رآ٢
-});
-console.log(محركالتشغيل(482));
-console.log(محركالتشغيل(368) + لع.length + محركالتشغيل(397) + محركالتشغيل(339) + (ز ? محركالتشغيل(373) : محركالتشغيل(498)));
-console.log(محركالتشغيل(346) + ر.length + محركالتشغيل(339) + (سقشآ ? محركالتشغيل(373) : محركالتشغيل(498)));
-console.log(محركالتشغيل(401) + اثظ.length + محركالتشغيل(220));
-console.log(محركالتشغيل(480) + ف.length);
-console.log(محركالتشغيل(426) + صأب.length + محركالتشغيل(235));
-console.log(محركالتشغيل(243) + ق١٧.length + محركالتشغيل(490));
-console.log(محركالتشغيل(453) + آر.length);
-console.log(محركالتشغيل(399) + اصو / 60000 + محركالتشغيل(226) + أ + محركالتشغيل(485) + غن / 1000 + محركالتشغيل(454));
